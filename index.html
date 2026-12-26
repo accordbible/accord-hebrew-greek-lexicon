@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AccordBible Lexicons — ABHL &amp; ABGL Preface &amp; Features</title>
+  <style>
+    :root {
+      --bg: #0f1218;
+      --surface: #171c26;
+      --surface-2: #1f2634;
+      --border: #2c3547;
+      --text: #e6ebf5;
+      --muted: #9aa7bd;
+      --gold: #eab308;
+      --gold-soft: rgba(234, 179, 8, 0.14);
+      --blue: #60a5fa;
+      --teal: #34d399;
+      --radius: 12px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --surface-2: #f1f5f9;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #475569;
+        --gold: #b45309;
+        --gold-soft: rgba(180, 83, 9, 0.1);
+        --blue: #1d4ed8;
+        --teal: #047857;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+    }
+
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, var(--surface) 0%, var(--surface-2) 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px 36px;
+      margin-bottom: 36px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: var(--gold-soft);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.85rem, 3.6vw, 2.6rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 780px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin: 28px 0 36px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+    }
+
+    .stat-num {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1.15;
+    }
+
+    .stat-label {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    h2 {
+      margin: 40px 0 14px;
+      font-size: 1.45rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 1.12rem;
+      color: var(--blue);
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 20px;
+      margin: 18px 0 28px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .card ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+
+    .card li {
+      margin-bottom: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      font-size: 0.94rem;
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-2);
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .sample-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 22px 26px;
+      margin: 18px 0;
+      font-size: 0.95rem;
+    }
+
+    .heb {
+      font-family: "SBL Hebrew", "Ezra SIL", "Times New Roman", serif;
+      font-size: 1.25em;
+      color: var(--gold);
+      direction: rtl;
+      unicode-bidi: isolate;
+    }
+
+    .grk {
+      font-family: "SBL Greek", "Gentium Plus", "Times New Roman", serif;
+      font-size: 1.12em;
+      color: var(--gold);
+    }
+
+    .ref {
+      color: var(--teal);
+      font-weight: 600;
+    }
+
+    .xref {
+      color: var(--blue);
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface-2);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="eyebrow">AccordBible Original Lexicography</div>
+      <h1>AccordBible Hebrew (ABHL) &amp; Greek (ABGL) Lexicons</h1>
+      <p class="subtitle">
+        Original, corpus-grounded, scholarly-grade Biblical Hebrew, Aramaic, Septuagint, and New Testament Greek
+        lexicons—100% authored from scratch in clean BibleMate native HTML and factually audited against authoritative
+        reference standards, surpassing traditional print works in clarity, morphological precision, and dual-testament
+        integration.
+      </p>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <div class="stat-num">8,728</div>
+        <div class="stat-label"><strong>ABHL Entries (v1.4 · 100% Original)</strong><br>8,030 Hebrew · 698 Aramaic ·
+          52.73 MB</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">15,122</div>
+        <div class="stat-label"><strong>ABGL Entries (v1.4 · 100% Original)</strong><br>4,006 NT &amp; LXX · 1,389 NT ·
+          9,727 LXX · 76.71 MB</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">1,188,287</div>
+        <div class="stat-label"><strong>Audited Word Mappings</strong><br>100.00% OT + LXX + NT Coverage</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">100%</div>
+        <div class="stat-label"><strong>Original &amp; QA-Verified</strong><br>450 Pro-Reviewed · 16,185 Factual QA
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Preface</h2>
+      <p>
+        For generations, biblical scholars have depended on landmark print lexicons—<strong>BDBE</strong> and
+        <strong>HALOT</strong> for the Hebrew Bible, and <strong>BDAG</strong> and <strong>LSJ</strong> for Greek.
+        Yet print lexicons carry unavoidable physical compromises: dense walls of text, cryptic abbreviations
+        (<code>pf.</code>, <code>sffx.</code>, <code>v.l.</code>, <code>al.</code>, <code>q.v.</code>), approximate
+        occurrence counts, and a fragmented boundary between Septuagint (LXX) and New Testament (NT) vocabulary.
+      </p>
+      <p>
+        <strong>ABHL</strong> (<em>AccordBible Hebrew Lexicon</em>) and <strong>ABGL</strong> (<em>AccordBible Greek
+          Lexicon</em>) are built directly from audited, word-by-word morphological corpora of the Masoretic OT,
+        the Septuagint (including Deuterocanonical books), and the Greek New Testament. Every occurrence count,
+        morphological paradigm, recurring collocation, and clickable verse citation is programmatically verified
+        against the biblical text itself and presented in clean, scannable BibleMate native HTML.
+      </p>
+    </section>
+
+    <section>
+      <h2>Why ABHL &amp; ABGL Surpass Traditional Print Lexicons</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Dimension</th>
+            <th>Traditional Print Lexicons (HALOT / BDBE / BDAG / LSJ)</th>
+            <th>AccordBible Lexicons (ABHL &amp; ABGL)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Originality &amp; Licensing</strong></td>
+            <td>Proprietary copyrighted print text</td>
+            <td><strong>100.00% original authored</strong> <em>Core Meaning</em> &amp; <em>Lexical Analysis</em> across
+              all <code>23,850</code> entries, factually verified against standard reference lexicons</td>
+          </tr>
+          <tr>
+            <td><strong>Layout &amp; Clarity</strong></td>
+            <td>Single-paragraph walls of text with dense Latin/German abbreviations</td>
+            <td>Multi-section HTML with structured <code>I./II.</code> &amp; <code>1./2.</code> sense hierarchies,
+              bulleted paradigms, and clear modern English</td>
+          </tr>
+          <tr>
+            <td><strong>Corpus Precision</strong></td>
+            <td>Selective or approximate occurrence counts (<code>ca. 2500×</code>)</td>
+            <td>Exact, 100% audited occurrence counts by book, biblical genre, stem, conjugation, and case</td>
+          </tr>
+          <tr>
+            <td><strong>LXX + NT Integration</strong></td>
+            <td>Split between NT-only (<code>BDAG</code>) and Classical (<code>LSJ</code>) lexicons</td>
+            <td>One unified <code>ABGL</code> with dedicated <strong>LXX Context</strong>, <strong>NT Context</strong>,
+              and <strong>LXX → NT Bridge</strong> sections</td>
+          </tr>
+          <tr>
+            <td><strong>Paradigm Depth</strong></td>
+            <td>Inline lists of abbreviated forms</td>
+            <td>Full <strong>Binyan × Conjugation</strong>, <strong>State × Number</strong>, and <strong>Tense × Voice /
+                Case × Number</strong> breakdowns with attested forms and genre-diverse citations</td>
+          </tr>
+          <tr>
+            <td><strong>Syntactic Collocations</strong></td>
+            <td>Occasional manually noted idioms</td>
+            <td>Corpus-wide recurring phrase patterns extracted directly from OT clauses, LXX verses, and NT verses</td>
+          </tr>
+          <tr>
+            <td><strong>Interactivity</strong></td>
+            <td>Static references</td>
+            <td>Clickable BibleMate native links for verses (<code>bcv</code>), cognate families
+              (<code>abhlid</code>/<code>abglid</code>), and external lexicons</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Feature Highlights</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>ABHL — AccordBible Hebrew Lexicon</h3>
+          <ul>
+            <li><strong>Hebrew &amp; Aramaic Separation:</strong> <code>8,030</code> Biblical Hebrew and
+              <code>698</code> Biblical Aramaic entries mapped cleanly across all <code>426,581</code> OT words.</li>
+            <li><strong>Complete Binyan × Conjugation Analysis:</strong> Captures every attested verbal stem (including
+              substantivized participles) broken down by <em>Perfect, Imperfect, Wayyiqtol, Imperative, Infinitive,</em>
+              and <em>Participle</em>.</li>
+            <li><strong>Nominal State &amp; Suffix Paradigms:</strong> Breaks down nouns and adjectives across
+              <em>Absolute, Construct,</em> and <em>Pronominal Suffix</em> states.</li>
+            <li><strong>Clause-Level Collocations &amp; Root Families:</strong> Surfaces recurring Hebrew constructions
+              and links sibling <code>ABHL</code> entries sharing the same consonantal root.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>ABGL — AccordBible Greek Lexicon</h3>
+          <ul>
+            <li><strong>Unified NT + LXX Vocabulary:</strong> <code>15,122</code> entries covering all
+              <code>138,013</code> NT words and all <code>623,693</code> LXX words (54 OT &amp; Deuterocanonical books).
+            </li>
+            <li><strong>Dedicated LXX &amp; NT Contexts:</strong> Every word attested in both corpora
+              (<code>4,006</code> entries) presents separate LXX and NT distributions, paradigms, collocations, and
+              clickable citations.</li>
+            <li><strong>LXX → NT Semantic Bridge:</strong> Explicitly compares Septuagint and New Testament frequency
+              and primary contextual renderings.</li>
+            <li><strong>Curated Theological Commentary:</strong> Original exegetical notes on foundational
+              biblical-theological terms.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Sample Entry Previews</h2>
+
+      <div class="sample-box">
+        <p><strong class="heb">דֶּרֶךְ</strong> (<em>derek</em> / dereḵ) — <strong>Biblical Hebrew</strong> · Noun,
+          Preposition, Adverb · <strong>706×</strong> across 32 OT books</p>
+        <p><strong>Core Meaning:</strong> <em>way, road, journey, conduct</em><br><strong>Corpus Renderings:</strong>
+          <em>way</em> (706×)</p>
+        <p><strong>Lexical Analysis:</strong><br>From <span class="heb">דרך</span> (&ldquo;to tread,
+          march&rdquo;).<br><strong>I.</strong> <em>Concrete &amp; spatial</em>: trodden path, road, highway; by
+          extension, a journey or distance traveled (<span class="heb">דֶּרֶךְ יֹום</span>, &ldquo;a day&rsquo;s
+          journey&rdquo;), or direction functioning prepositionally/adverbially (&ldquo;toward, by way
+          of&rdquo;).<br><strong>II.</strong> <em>Figurative, ethical &amp; theological</em>: manner of life, custom, or
+          moral conduct (<span class="heb">דֶּרֶךְ אֶרֶץ</span>, &ldquo;way of all the earth&rdquo;); prominent in
+          wisdom and prophetic literature for righteous versus wicked behavior, and for the revealed will, governance,
+          and redemptive action of God (<span class="heb">דֶּרֶךְ יְהוָה</span>).</p>
+        <p><strong>Cross-References:</strong> eStrong: <span class="xref">H1870</span> | HALOT: <span
+            class="xref">HALOT1962</span> | BDBE: <span class="xref">BDBE1999</span> | CHALOT: <span
+            class="xref">CHALOT1877</span></p>
+      </div>
+
+      <div class="sample-box">
+        <p><strong class="grk">λόγος</strong> (<em>logos</em> / loɣos) — Noun · <strong>NT &amp; LXX</strong> (NT:
+          <strong>330×</strong> in 24 books · LXX: <strong>1,239×</strong> in 50 books)</p>
+        <p><strong>Core Meaning:</strong> <em>word, speech, message, reason, account</em><br><strong>Corpus
+            Renderings:</strong> <em>word</em> (904×), <em>words</em> (632×), <em>account</em> (11×), <em>reason</em>
+          (5×), <em>matter</em> (4×)</p>
+        <p><strong>Theological &amp; Semantic Note:</strong> Encompasses both spoken/written communication and
+          rational/relational accounting. In the LXX it translates Hebrew <span class="heb">דָּבָר</span> (God&rsquo;s
+          creative and prophetic word), preparing the ground for John&rsquo;s Prologue (John 1:1, 14), where <span
+            class="grk">ὁ λόγος</span> designates the eternal, incarnate Son.</p>
+        <p><strong>Septuagint (LXX) Context (1,239×):</strong> Full case/number paradigm, top LXX books (Historical
+          Books, Prophets, Deuterocanonical), recurring collocations, and clickable citations (<span class="ref">Gen
+            11:1</span>, <span class="ref">Ps 32:6</span>, <span class="ref">Isa 2:3</span>).</p>
+        <p><strong>New Testament (NT) Context (330×):</strong> Full case/number paradigm, top NT books (Acts, John,
+          Luke, 1 Corinthians), recurring collocations (<span class="grk">λόγος + θεός</span>, <span class="grk">λόγος +
+            κύριος</span>), and clickable citations (<span class="ref">John 1:1</span>, <span class="ref">Acts
+            6:7</span>, <span class="ref">Rom 9:6</span>).</p>
+        <p><strong>Cross-References:</strong> eStrong: <span class="xref">G3056</span> | BDAG: <span
+            class="xref">BDAG4716</span> | LSJ: <span class="xref">LSJ78000</span></p>
+      </div>
+    </section>
+
+    <footer>
+      <strong>Deliverables in <code>lexicons/ABHL_ABGL/</code>:</strong>
+      <code>ABHL.tsv</code> · <code>ABGL.tsv</code> · <code>ABHL-TC.tsv</code> · <code>ABGL-TC.tsv</code> ·
+      <code>mapping_ABHL.tsv</code> · <code>mapping_ABGL.tsv</code> · <code>mapping_ABGL_LXX.tsv</code> ·
+      <code>transliteration_ABHL.tsv</code> · <code>transliteration_ABGL.tsv</code> ·
+      <code>transliteration_AHGB.tsv</code> · <code>transliteration_ARLXX.tsv</code> ·
+      <code>morphology_corrected.tsv</code> · <code>morphologyLXX_corrected.tsv</code> ·
+      <code>morphology_tc_corrected.tsv</code> · <code>morphologyLXX_tc_corrected.tsv</code> · <code>README.md</code> ·
+      <code>TRADITIONAL_CHINESE_EDITION.md</code> · <code>V1_4_FACTUAL_QA_AUDIT.md</code> ·
+      <code>V1_3_LXX_REFINEMENT_AND_AUDIT.md</code> · <code>V1_2_REFINEMENT_AND_AUDIT.md</code> ·
+      <code>TRANSLITERATION_AND_ONOMASTICS_V1_1.md</code> · <code>PREFACE_AND_FEATURES.md</code> ·
+      <code>index.html</code><br>
+      <strong>Compiled BibleMate Databases (<code>lexicons/lexicons/</code> &amp;
+        <code>~/biblemate/data/lexicons/</code>):</strong>
+      <code>ABHL.lexicon</code> (52.73 MB) · <code>ABGL.lexicon</code> (76.71 MB) · <code>ABHL-TC.lexicon</code> (53.23
+      MB) · <code>ABGL-TC.lexicon</code> (79.79 MB)
+    </footer>
+  </div>
+</body>
+
+</html>

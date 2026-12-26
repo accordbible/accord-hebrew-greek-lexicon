@@ -1,0 +1,529 @@
+globalid	book	wordid	chapter	verse	Lexeme	FormattedWord	refined_translation	audit_category	lexicon_ref	reason	corrected_translation
+wh636	1	636	1	30	כֹּל	כֹ֣ל	everything everything	duplicate_word_glitch	HALOT3833	Accidental consecutive word duplication ('everything') in word-aligned rendering.	everything
+wh4099	1	4099	9	3	לְ	לָכֶ֖ם	you you	duplicate_word_glitch	HALOT4055	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+wh5069	1	5069	11	6	כֹּל	כֻלָּ֔ם	they they all	duplicate_word_glitch	HALOT3833	Accidental consecutive word duplication ('they') in word-aligned rendering.	they all
+wh7466	1	7466	17	9	אַתָּה	אַתָּ֖ה	As for you you	duplicate_word_glitch	HALOT932	Accidental consecutive word duplication ('you') in word-aligned rendering.	As for you
+wh7994	1	7994	18	11	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh11385	1	11385	24	14	היה	הָיָ֣ה	May may be	duplicate_word_glitch	HALOT2066	Accidental consecutive word duplication ('May') in word-aligned rendering.	May be
+wh12770	1	12770	25	22	זֶה	זֶּ֖ה	this is is this happening to	duplicate_word_glitch	HALOT2226	Accidental consecutive word duplication ('is') in word-aligned rendering.	this is this happening to
+wh14654	1	14654	28	9	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh15080	1	15080	29	7	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh16107	1	16107	30	32	כֹּל	כָל	every every	duplicate_word_glitch	HALOT3833	Accidental consecutive word duplication ('every') in word-aligned rendering.	every
+wh16136	1	16136	30	33	כֹּל	כֹּ֣ל	Any any	duplicate_word_glitch	HALOT3833	Accidental consecutive word duplication ('Any') in word-aligned rendering.	Any
+wh18684	1	18684	34	14	לֹא	לֹ֤א	We we	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('We') in word-aligned rendering.	We
+wh19832	1	19832	36	18	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh19926	1	19926	36	24	יֵמִם	יֵּמִם֙	yemim	lexical_semantic_audit	HALOT3420	Raw untranslated transliteration ('yemim'); standard scholarly rendering following Vulgate/Peshitta (and noted in HALOT3420/CHALOT3286/ABHL3171) is 'hot springs'.	hot springs
+wh20552	1	20552	37	22	אמר	יֹּ֨אמֶר	said said	duplicate_word_glitch	HALOT590	Accidental consecutive word duplication ('said') in word-aligned rendering.	said
+wh20564	1	20564	37	22	זֶה	זֶּה֙	this this	duplicate_word_glitch	HALOT2226	Accidental consecutive word duplication ('this') in word-aligned rendering.	this
+wh27129	1	27129	47	24	לְ	לְ	for for	duplicate_word_glitch	HALOT4055	Accidental consecutive word duplication ('for') in word-aligned rendering.	for
+wh34006	2	34006	10	9	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh34883	2	34883	12	11	מָתְנַיִם	מָתְנֵיכֶ֣ם	with your your waist	duplicate_word_glitch	HALOT5331	Accidental consecutive word duplication ('your') in word-aligned rendering.	with your waist
+wh37678	2	37678	16	14	כְּ	כַּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh38009	2	38009	16	31	גַּד	גַּד֙	seed	lexical_semantic_audit	HALOT1454	Word-alignment shift (swap with preceding wh38008 זֶרַע 'seed'): Hebrew כְּזֶרַע גַּד ('like seed of coriander') was rendered 'like coriander seed' in English word order, so 'seed' was misaligned onto גַּד, which means 'coriander' (Coriandrum sativum).	coriander
+wh39467	2	39467	19	19	חָזֵק	חָזֵ֣ק	louder louder	lexical_semantic_audit	HALOT2541	Duplicated/garbled rendering ('louder louder') for the single m.sg. adjective חָזֵק ('strong', idiomatically 'louder' for the horn blast in הֹלֵךְ וְחָזֵק); with the preceding וְ already rendered 'and', the verse reads 'grew and louder louder'. Reduce to 'louder'.	louder
+wh39731	2	39731	20	10	לֹא	לֹֽ֣א	not not	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('not') in word-aligned rendering.	not
+wh40196	2	40196	21	13	צדה	צָדָ֔ה	the killing was planned	lexical_semantic_audit	HALOT7103	Voice and word-level paraphrase error: צָדָה is an active Qal 3ms verb meaning 'to lie in wait (for)' (cf. BDBE7267), not a passive clause 'the killing was planned' that drops the subject 'he' and inserts an unattested noun 'the killing'.	he lay in wait
+wh47250	2	47250	32	34	עַל	עֲלֵיהֶ֖ם	them them	duplicate_word_glitch	HALOT6330	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+wh47277	2	47277	33	1	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh49765	2	49765	36	30	היה	הָיוּ֙	there were were	duplicate_word_glitch	HALOT2066	Accidental consecutive word duplication ('were') in word-aligned rendering.	there were
+wh55172	3	55172	6	21	מִנְחָה	מִנְחַ֣ת	the the grain offering	duplicate_word_glitch	HALOT4815	Accidental consecutive word duplication ('the') in word-aligned rendering.	the grain offering
+wh56158	3	56158	8	7	הַ	הָֽ	the the	duplicate_word_glitch	HALOT1985	Accidental consecutive word duplication ('the') in word-aligned rendering.	the
+wh58264	3	58264	11	26	אֲשֶׁר	אֲשֶׁ֣ר	that that that	duplicate_word_glitch	HALOT903	Accidental consecutive word duplication ('that') in word-aligned rendering.	that
+wh59773	3	59773	13	42	קָרַחַת	קָרַחְתֹּ֖ו	his his bald crown	duplicate_word_glitch	HALOT7637	Accidental consecutive word duplication ('his') in word-aligned rendering.	his bald crown
+wh63532	3	63532	18	11	לֹא	לֹ֥א	not not	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('not') in word-aligned rendering.	not
+wh73189	4	73189	5	22	מֵעִים	מֵעַ֔יִךְ	your inner parts your your	duplicate_word_glitch	HALOT4915	Accidental consecutive word duplication ('your') in word-aligned rendering.	your inner parts your
+wh73975	4	73975	7	5	אֵת	אִתָּ֔ם	them them	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+wh74230	4	74230	7	19	בְּ	בַ	with with	duplicate_word_glitch	HALOT953	Accidental consecutive word duplication ('with') in word-aligned rendering.	with
+wh74311	4	74311	7	25	בְּ	בַ	with with	duplicate_word_glitch	HALOT953	Accidental consecutive word duplication ('with') in word-aligned rendering.	with
+wh75939	4	75939	9	10	היה	יִהְיֶֽה	is is	duplicate_word_glitch	HALOT2066	Accidental consecutive word duplication ('is') in word-aligned rendering.	is
+wh76350	4	76350	10	7	תקע	תִּתְקְע֖וּ	you you must blow the trumpets	duplicate_word_glitch	HALOT9229	Accidental consecutive word duplication ('you') in word-aligned rendering.	you must blow the trumpets
+wh78687	4	78687	14	14	כִּי	כִּֽי	that that that that	duplicate_word_glitch	HALOT3812	Accidental consecutive word duplication ('that') in word-aligned rendering.	that
+wh79379	4	79379	15	4	סֹלֶת	סֹ֣לֶת	of of fine flour	duplicate_word_glitch	HALOT5960	Accidental consecutive word duplication ('of') in word-aligned rendering.	of fine flour
+wh79414	4	79414	15	6	סֹלֶת	סֹ֖לֶת	of of fine flour	duplicate_word_glitch	HALOT5960	Accidental consecutive word duplication ('of') in word-aligned rendering.	of fine flour
+wh79459	4	79459	15	9	סֹלֶת	סֹ֖לֶת	of of fine flour	duplicate_word_glitch	HALOT5960	Accidental consecutive word duplication ('of') in word-aligned rendering.	of fine flour
+wh79818	4	79818	15	29	לְ	לַ	both for for	duplicate_word_glitch	HALOT4055	Accidental consecutive word duplication ('for') in word-aligned rendering.	both for
+wh80830	4	80830	16	40	לֹא	לֹֽא	no no	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('no') in word-aligned rendering.	no
+wh82645	4	82645	20	6	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh88438	4	88438	29	33	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh88498	4	88498	29	37	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh93023	5	93023	1	10	כְּ	כְּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh93814	5	93814	2	5	לֹא	לֹֽא	not not	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('not') in word-aligned rendering.	not
+wh95361	5	95361	4	9	כֹּל	כֹּ֖ל	as as	duplicate_word_glitch	HALOT3833	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh97166	5	97166	6	11	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh97367	5	97367	6	24	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh98179	5	98179	8	9	אֲשֶׁר	אֲשֶׁ֣ר	whose whose	duplicate_word_glitch	HALOT903	Accidental consecutive word duplication ('whose') in word-aligned rendering.	whose
+wh99583	5	99583	10	22	כְּ	כְּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh100040	5	100040	11	21	כְּ	כִּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh100757	5	100757	12	20	בְּ	בְּ	as as	duplicate_word_glitch	HALOT953	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh101604	5	101604	14	8	הוּא	הוּא֙	it it	duplicate_word_glitch	HALOT2035	Accidental consecutive word duplication ('it') in word-aligned rendering.	it
+wh102422	5	102422	15	21	כִּי	כִֽי	If if	duplicate_word_glitch	HALOT3812	Accidental consecutive word duplication ('If') in word-aligned rendering.	If
+wh104151	5	104151	19	12	אֵת	אֹתֹ֖ו	him him	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+wh104208	5	104208	19	15	וְ	וּ	or or	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('or') in word-aligned rendering.	or
+wh105006	5	105006	21	11	בְּ	בָ֔הּ	her her	duplicate_word_glitch	HALOT953	Accidental consecutive word duplication ('her') in word-aligned rendering.	her
+wh106311	5	106311	23	24	כְּ	כְּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh109143	5	109143	28	55	אֶחָד	אַחַ֣ד	any any	duplicate_word_glitch	HALOT276	Accidental consecutive word duplication ('any') in word-aligned rendering.	any
+wh113450	6	113450	2	4	בוא	בָּ֤אוּ	came came	duplicate_word_glitch	HALOT1022	Accidental consecutive word duplication ('came') in word-aligned rendering.	came
+wh119934	6	119934	11	21	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh120049	6	120049	12	2	מִן	מֵ	from from	duplicate_word_glitch	HALOT4788	Accidental consecutive word duplication ('from') in word-aligned rendering.	from
+wh120375	6	120375	13	1	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh123590	6	123590	19	13	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh125041	6	125041	21	35	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh125104	6	125104	21	39	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh131725	7	131725	7	12	כְּ	כָּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh131735	7	131735	7	12	כְּ	כַּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh137542	7	137542	16	14	אֶרֶג	אֶ֖רֶג	web	lexical_semantic_audit	BDBE731	Terminology/alignment shift: in Judg 16:14 ארג denotes the weaving frame ('hand-loom to which Samson's hair was fastened', BDBE731; HALOT760 gives 'weaver's bobbin' for Job 7:6 and proposes deleting הארג here), never 'web' (woven fabric), which renders the following noun מסכת (137546). 'The pin of the web and the warp' confuses the loom with the fabric.	loom
+wh137978	7	137978	16	31	אֵת	אֹתֹו֒	him him	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+wh138485	7	138485	18	7	עֶצֶר	עֶ֔צֶר	or control them	lexical_semantic_audit	HALOT6535	Garbled phrasing and syntactic mismatch: in 'No one to bully in the land held power or control them', 'or control them' turns the singular noun עֶצֶר (in construct יוֹרֵשׁ עֶצֶר, 'possessor of oppression/restraint') into an ungrammatical verb phrase with a tense clash, missing 'over', and a spurious pronoun 'them'. HALOT6535 (preferred option a) and CHALOT6339 define עֶצֶר as 'oppression' (BDBE6673 'restraint (?)').	of oppression
+wh140648	7	140648	20	33	מַעֲרֶה	מַּֽעֲרֵה	near	lexical_semantic_audit	HALOT4952	Wrong lexical meaning: 'near' matches neither MT מַעֲרֶה ('glade, clearing', HALOT4952, CHALOT4770; 'bare, open space', BDBE5074) nor the common emendation מַעֲרָב ('west of', LXX-A). Render MT מַעֲרֶה as 'the clearing of' (or emended מַעֲרָב as 'west of').	the clearing of
+wh141035	7	141035	21	3	לָמָה	לָמָ֗ה	why Why	duplicate_word_glitch	HALOT4205	Accidental consecutive word duplication ('why') in word-aligned rendering.	why
+wh141460	7	141460	21	22	לֹא	לֹ֥א	not not	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('not') in word-aligned rendering.	not
+wh142681	9	142681	2	29	לָמָה	לָ֣מָּה	Why why	duplicate_word_glitch	HALOT4205	Accidental consecutive word duplication ('Why') in word-aligned rendering.	Why
+wh145100	9	145100	8	2	היה	יְהִ֞י	was was	duplicate_word_glitch	HALOT2066	Accidental consecutive word duplication ('was') in word-aligned rendering.	was
+wh145866	9	145866	9	15	יְהוָה	יהוָ֔ה	the the LORD	duplicate_word_glitch	HALOT3250	Accidental consecutive word duplication ('the') in word-aligned rendering.	the LORD
+wh148037	9	148037	13	11	כִּי	כִֽי	that that that	duplicate_word_glitch	HALOT3812	Accidental consecutive word duplication ('that') in word-aligned rendering.	that
+wh149838	9	149838	15	14	זֶה	זֶּ֖ה	this this	duplicate_word_glitch	HALOT2226	Accidental consecutive word duplication ('this') in word-aligned rendering.	this
+wh150926	9	150926	17	8	לֹא	לֹ֧וא	Am not not	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('not') in word-aligned rendering.	Am not
+wh151703	9	151703	17	40	לְ	לֹ֛ו	his his	duplicate_word_glitch	HALOT4055	Accidental consecutive word duplication ('his') in word-aligned rendering.	his
+wh154106	9	154106	20	31	אֵת	אֹתֹו֙	him him	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+wh155885	9	155885	23	26	הלך	יֵּ֨לֶךְ	went went	duplicate_word_glitch	HALOT2087	Accidental consecutive word duplication ('went') in word-aligned rendering.	went
+wh157090	9	157090	25	26	מִן	מִ	from from	duplicate_word_glitch	HALOT4788	Accidental consecutive word duplication ('from') in word-aligned rendering.	from
+wh157270	9	157270	25	33	מִן	מִ	from from	duplicate_word_glitch	HALOT4788	Accidental consecutive word duplication ('from') in word-aligned rendering.	from
+wh159330	9	159330	29	7	עשׂה	תַעֲשֶׂ֣ה	do do	duplicate_word_glitch	HALOT6629	Accidental consecutive word duplication ('do') in word-aligned rendering.	do
+wh160448	9	160448	31	12	אֵת	אֹתָ֖ם	them them	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+wh163841	10	163841	6	19	אֶשְׁפָּר	אֶשְׁפָּ֣ר	portion	lexical_semantic_audit	HALOT897	Bare 'portion' is incomplete/underspecified in a list of specific food items ('one cake of bread, one portion, and one raisin cake') and contradicts HALOT897 and CHALOT867, which both render אשפר as 'date cake' (cf. ABT trans 'date cake,', NIV/CSB/NET/LEB/BSB; BDBE867 notes the etymology is uncertain and cites Gk Aq/Symm 'cake or roll', while traditional 'portion of meat' reflects an older conjecture).	date cake
+wh164439	10	164439	7	23	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh167311	10	167311	13	8	לבב	תְּלַבֵּ֣ב	shaped	lexical_semantic_audit	BDBE4156	Denominative Piel of לבבה means 'make cakes' (BDBE4156) / 'bake cakes' (HALOT4081, CHALOT3909). Bare 'shaped' drops the denominative object and creates ungrammatical phrasing ('shaped in front of him').	made cakes
+wh168685	10	168685	14	26	רֹאשׁ	רֹאשֹׁ֔ו	his his head	duplicate_word_glitch	HALOT7713	Accidental consecutive word duplication ('his') in word-aligned rendering.	his head
+wh169714	10	169714	15	36	בֵּן	בְנֵיהֶ֔ם	their sons son son	duplicate_word_glitch	HALOT1240	Garbled repeated noun ('their sons son son') for בְנֵיהֶם; restore 'their sons'.	their sons
+wh170444	10	170444	17	8	כְּ	כְּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh170533	10	170533	17	11	כְּ	כַּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh171917	10	171917	18	32	עַל	עָלֶ֖יךָ	against you you	duplicate_word_glitch	HALOT6330	Accidental consecutive word duplication ('you') in word-aligned rendering.	against you
+wh172457	10	172457	19	19	אַל	אַל	do not not	duplicate_word_glitch	HALOT438	Accidental consecutive word duplication ('not') in word-aligned rendering.	do not
+wh174240	10	174240	21	20	מָדֹון	מָדֹ֗ון	of conflict who	lexical_semantic_audit	HALOT4363	Both HALOT4363 and BDBE4451 (plus BDBE4440 on Ketiv מדין) specifically reject the 'strife/contention' sense at 2 Sam 21:20 and direct reading מִדָּה ('stature', cf. Tg., 1 Chr 20:6), matching the context of the giant descended from Rapha. Retaining 'who' keeps the English clause grammatical ('a man of great stature who ... had six and six').	of great stature who
+wh179329	11	179329	4	20	כְּ	כַּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh180176	11	180176	6	6	הַ	הַ	The the	duplicate_word_glitch	HALOT1985	Accidental consecutive word duplication ('The') in word-aligned rendering.	The
+wh184957	11	184957	10	27	כְּ	כַּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh185798	11	185798	11	37	אֵת	אֹתְךָ֣	As for you you	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('you') in word-aligned rendering.	As for you
+wh191153	11	191153	18	36	כִּי	כִּֽי	that that that	duplicate_word_glitch	HALOT3812	Accidental consecutive word duplication ('that') in word-aligned rendering.	that
+wh192841	11	192841	20	37	נכה	יַּכֵּ֥הוּ	struck him him	duplicate_word_glitch	HALOT5593	Accidental consecutive word duplication ('him') in word-aligned rendering.	struck him
+wh193105	11	193105	21	5	מָה	מַה	Why Why	duplicate_word_glitch	HALOT4390	Accidental consecutive word duplication ('Why') in word-aligned rendering.	Why
+wh198156	12	198156	5	27	כְּ	כַּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh203773	12	203773	14	7	שֵׁם	שְׁמָהּ֙	it it	duplicate_word_glitch	HALOT8595	Accidental consecutive word duplication ('it') in word-aligned rendering.	it
+wh209853	12	209853	23	3	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh392453	13	392453	2	49	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh392755	13	392755	3	21	וְ	וִ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh398466	13	398466	13	1	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh401673	13	401673	20	3	חָרִיץ	חֲרִיצֵ֤י	axes	lexical_semantic_audit	HALOT2919	"חֲרִיצֵי הַבַּרְזֶל denotes iron picks (HALOT2919), iron hoes (CHALOT2799), or sharp iron cutting/threshing instruments (BDBE2980), not ""axes."" ""axes"" confuses this noun with מַגְזְרֹת (H4037) in the parallel 2 Sam 12:31 (where ABT itself renders חֲרִצֵי as ""picks"")."	picks
+wh402882	13	402882	22	18	לֹא	לֹ֨א	not not	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('not') in word-aligned rendering.	not
+wh407810	14	407810	3	4	הַ	הַ	the the	duplicate_word_glitch	HALOT1985	Accidental consecutive word duplication ('the') in word-aligned rendering.	the
+wh411660	14	411660	9	27	כְּ	כַּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh411780	14	411780	10	3	לְ	לֹ֔ו	for him him	duplicate_word_glitch	HALOT4055	Accidental consecutive word duplication ('him') in word-aligned rendering.	for him
+wh411985	14	411985	10	11	אֵת	אֶתְכֶם֙	you you	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+wh412054	14	412054	10	14	אֵת	אֶתְכֶם֙	you you	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+wh412855	14	412855	12	12	מִן	מִמֶּ֨נּוּ֙	from him him	duplicate_word_glitch	HALOT4788	Accidental consecutive word duplication ('him') in word-aligned rendering.	from him
+wh413310	14	413310	13	14	לְ	לָהֶ֤ם	of them them	duplicate_word_glitch	HALOT4055	Accidental consecutive word duplication ('them') in word-aligned rendering.	of them
+wh414814	14	414814	17	13	לְ	לֹ֖ו	He he	duplicate_word_glitch	HALOT4055	Accidental consecutive word duplication ('He') in word-aligned rendering.	He
+wh419046	14	419046	25	7	אַיִן	אֵ֤ין	is not not	duplicate_word_glitch	HALOT401	Accidental consecutive word duplication ('not') in word-aligned rendering.	is not
+wh419048	14	419048	25	7	עִם	עִם	with with	duplicate_word_glitch	HALOT6381	Accidental consecutive word duplication ('with') in word-aligned rendering.	with
+wh423309	14	423309	32	10	אַתֶּם	אַתֶּ֣ם	are you you	duplicate_word_glitch	HALOT941	Accidental consecutive word duplication ('you') in word-aligned rendering.	are you
+wh423793	14	423793	32	30	עִיר	עִ֣יר	the the city of	duplicate_word_glitch	HALOT6306	Accidental consecutive word duplication ('the') in word-aligned rendering.	the city of
+wh378390	15	378390	1	10	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh379348	15	379348	3	9	וְ	וְ֠	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh382487	15	382487	9	8	לְ	לָ֨נוּ֙	us us	duplicate_word_glitch	HALOT4055	Accidental consecutive word duplication ('us') in word-aligned rendering.	us
+wh384047	16	384047	2	13	אֲשֶׁר	אֲשֶׁר	which which	duplicate_word_glitch	HALOT903	Accidental consecutive word duplication ('which') in word-aligned rendering.	which
+wh385841	16	385841	5	18	היה	הָיָ֨ה	was was	duplicate_word_glitch	HALOT2066	Accidental consecutive word duplication ('was') in word-aligned rendering.	was
+wh387583	16	387583	8	15	שׁמע	יַשְׁמִ֗יעוּ	They they should announce	duplicate_word_glitch	HALOT8654	Accidental consecutive word duplication ('They') in word-aligned rendering.	They should announce
+wh388720	16	388720	9	38	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh369685	17	369685	9	22	כְּ	כַּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh369879	17	369879	9	28	כֹּל	כָל	every every every every	duplicate_word_glitch	HALOT3833	Accidental consecutive word duplication ('every') in word-aligned rendering.	every
+wh336324	18	336324	1	14	היה	הָי֣וּ	were were	duplicate_word_glitch	HALOT2066	Accidental consecutive word duplication ('were') in word-aligned rendering.	were
+wh338038	18	338038	7	20	לָמָה	לָ֤מָה	Why why	duplicate_word_glitch	HALOT4205	Accidental consecutive word duplication ('Why') in word-aligned rendering.	Why
+wh338159	18	338159	8	10	וְ	וּ֝	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh339286	18	339286	13	4	אַתֶּם	אַתֶּ֥ם	As for you you	duplicate_word_glitch	HALOT941	Accidental consecutive word duplication ('you') in word-aligned rendering.	As for you
+wh339417	18	339417	13	19	מִי	מִי	Who who	duplicate_word_glitch	HALOT4606	Accidental consecutive word duplication ('Who') in word-aligned rendering.	Who
+wh339812	18	339812	15	9	מָה	מַה	What What	duplicate_word_glitch	HALOT4390	Accidental consecutive word duplication ('What') in word-aligned rendering.	What
+wh341318	18	341318	21	17	כְּ	כַּ	How How	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('How') in word-aligned rendering.	How
+wh341919	18	341919	24	1	מַדּוּעַ	מַדּ֗וּעַ	Why why	duplicate_word_glitch	HALOT4364	Accidental consecutive word duplication ('Why') in word-aligned rendering.	Why
+wh342752	18	342752	28	18	רָאמֹות	רָאמֹ֣ות	Jewels	lexical_semantic_audit	HALOT7710	'Jewels' is an inaccurate generic substitute not attested in HALOT/BDBE/CHALOT for רָאמֹות in Job 28:18. Although HALOT7710 notes uncertainty, it proposes 'black corals, sea shells, pearls' (and BDBE1469/CHALOT7508/ABT Ezek 27:16 render 'coral'). 'Black coral' follows HALOT7710 and avoids repeating 'corals' (פְּנִינִים) later in the verse.	Black coral
+wh343331	18	343331	30	25	לֹא	לֹ֣א	Did not not	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('not') in word-aligned rendering.	Did not
+wh344486	18	344486	34	14	וְ	וְ֝	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh344870	18	344870	35	15	פַּשׁ	פַּ֣שׁ	ransgression	lexical_semantic_audit	HALOT7011	Corrupted/truncated spelling 'ransgression' (missing initial 't') in both rtr and verse text; restoring 'transgression' follows the standard emendation to פֶּשַׁע cited in HALOT7011 §2, BDBE7172, and CHALOT6816 (cf. MT 'folly' in HALOT7011 §1b).	transgression
+wh345651	18	345651	38	24	אֵי	אֵי	Where where	duplicate_word_glitch	HALOT363	Accidental consecutive word duplication ('Where') in word-aligned rendering.	Where
+wh346133	18	346133	40	2	יִסֹּור	יִסֹּ֑ור	Will correct him	lexical_semantic_audit	HALOT3440	Grammatical/alignment error caused by imposing NIV's reordered clause onto Hebrew word order: יִסֹּור is an indefinite masculine singular noun ('reprover, fault-finder'; HALOT3440, BDBE3506, CHALOT3307), not a finite verb with an interrogative particle ('Will', which belongs to הֲרֹב) or a 3ms object suffix ('him', absent in Hebrew).	a reprover
+wh346632	18	346632	42	3	מִי	מִ֤י	Who who	duplicate_word_glitch	HALOT4606	Accidental consecutive word duplication ('Who') in word-aligned rendering.	Who
+wh310739	19	310739	2	1	לָמָה	לָ֭מָּה	Why why	duplicate_word_glitch	HALOT4205	Accidental consecutive word duplication ('Why') in word-aligned rendering.	Why
+wh311458	19	311458	8	1	עַל	עַֽל	accordin	lexical_spelling_audit	HALOT5886	Truncated spelling ('accordin' missing 'g to') in Ps 8:1 superscription (paired with wh311460 'ittit' -> 'Gittith').	according to
+wh311460	19	311460	8	1	גִּתִּית	גִּתִּ֗ית	ittit	lexical_semantic_audit	HALOT1733	Corrupted substring truncation of 'gittith' (ABT Ps 8:1 splits 'according to the gittith' into 'accordin g to the g ittit h'). Restore the standard musical term 'Gittith' (cf. ABT Ps 81:1, 84:1).	Gittith
+wh311764	19	311764	10	1	לָמָה	לָמָ֣ה	Why Why	duplicate_word_glitch	HALOT4205	Accidental consecutive word duplication ('Why') in word-aligned rendering.	Why
+wh313105	19	313105	18	44	לְ	לִ֑י	me me	duplicate_word_glitch	HALOT4055	Accidental consecutive word duplication ('me') in word-aligned rendering.	me
+wh316255	19	316255	37	4	מִשְׁאָלָה	מִשְׁאֲלֹ֥ת	what asks for	lexical_semantic_audit	HALOT5197	Garbled split rendering and inverted syntax: מִשְׁאֲלֹת is a feminine plural construct noun meaning 'desires/requests' (of your heart), not 'what asks for' (which flips לִבֶּךָ from possessor/subject to object in 'what asks for your heart'). Compare HALOT5197 'desire' and BDBE5333 'request, petition'.	the desires of
+wh322786	19	322786	74	1	לָמָה	לָמָ֣ה	Why Why	duplicate_word_glitch	HALOT4205	Accidental consecutive word duplication ('Why') in word-aligned rendering.	Why
+wh325683	19	325683	88	14	לָמָה	לָמָ֣ה	Why Why	duplicate_word_glitch	HALOT4205	Accidental consecutive word duplication ('Why') in word-aligned rendering.	Why
+wh325778	19	325778	89	6	מִי	מִ֣י	who Who	duplicate_word_glitch	HALOT4606	Accidental consecutive word duplication ('who') in word-aligned rendering.	who
+wh326042	19	326042	89	33	פור	אָפִ֣יר	I will take	lexical_semantic_audit	HALOT6758	Bare 'I will take' omits the required directional particle/sense and misrepresents פור/פרר hif. ('break, frustrate, annul'; cf. BDBE7154, CHALOT6563) as well as the variant אָסִיר ('remove, take away', cited in HALOT6758 and BDBE7154) in Ps 89:33 (MT 89:34). 'I will withdraw' is accurate standalone and natural before 'from him' (מֵעִמּוֹ), matching CSB/BSB.	I will withdraw
+wh326601	19	326601	92	5	מָה	מַה	How How	duplicate_word_glitch	HALOT4390	Accidental consecutive word duplication ('How') in word-aligned rendering.	How
+wh326781	19	326781	94	3	עלז	יַעֲלֹֽזוּ	will will celebrate	duplicate_word_glitch	HALOT6346	Accidental consecutive word duplication ('will') in word-aligned rendering.	will celebrate
+wh326853	19	326853	94	12	אֲשֶׁר	אֲשֶׁר	whom whom	duplicate_word_glitch	HALOT903	Accidental consecutive word duplication ('whom') in word-aligned rendering.	whom
+wh329178	19	329178	106	23	שׁמד	הַשְׁמִ֫ידָ֥ם	destroying them them	duplicate_word_glitch	HALOT8606	Accidental consecutive word duplication ('them') in word-aligned rendering.	destroying them
+wh329689	19	329689	107	26	נֶפֶשׁ	נַ֝פְשָׁ֗ם	their their courage	duplicate_word_glitch	HALOT5685	Accidental consecutive word duplication ('their') in word-aligned rendering.	their courage
+wh329923	19	329923	108	8	וְ	וְ֭	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh334230	19	334230	137	7	בְּ	בָּֽהּ	her her her	duplicate_word_glitch	HALOT953	Accidental consecutive word duplication ('her') in word-aligned rendering.	her
+wh334537	19	334537	139	21	לֹא	לֹֽוא	Do not not	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('not') in word-aligned rendering.	Do not
+wh334808	19	334808	141	9	מִן	מִ֣	from from	duplicate_word_glitch	HALOT4788	Accidental consecutive word duplication ('from') in word-aligned rendering.	from
+wh347124	20	347124	1	22	עַד	עַד	How How	duplicate_word_glitch	HALOT6120	Accidental consecutive word duplication ('How') in word-aligned rendering.	How
+wh348790	20	348790	7	22	עֶכֶס	עֶ֗כֶס	a fetter	lexical_semantic_audit	HALOT6322	Garbled in context: 'like a fetter to the discipline of a fool' compares a person to an inanimate shackle (parallel to 'like an ox going to the slaughter'). Under the nominal fetter/hobble derivation (HALOT6322/BDBE6461 Arb. ʿikās 'hobble'), idiomatic English requires metonymic 'one in fetters' (cf. ASV, NASB); alternatively HALOT6323 redirects Prov 7:22 to HALOT6322 עכס ('to hop', revocalized as כַּעֲכֹס/כְּעַכֵּס).	one in fetters
+wh352540	20	352540	21	14	כפה	יִכְפֶּה	calms calms	lexical_semantic_audit	HALOT3953	Duplicate word in refined_translation ('calms calms') for single verb יִכְפֶּה ('subdue, avert, soothe [anger]'). Removing the duplication leaves a valid rendering matching CHALOT3791 ('soothe, avert (anger)').	calms
+wh353462	20	353462	24	12	לֹא	לֹא	not not	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('not') in word-aligned rendering.	not
+wh353569	20	353569	24	21	וְ	וָ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh353682	20	353682	24	32	וְ	וָֽ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh355127	20	355127	30	1	אֻכָל	אֻכָֽל	I am weary	lexical_semantic_audit	HALOT429	Mistranslation/bleed from the emended reading of the preceding word לְאִיתִיאֵל (לָאִיתִי אֵל, 'I am weary, O God'; BDBE400), resulting in an incoherent mix ('to Itiel to Itiel and I am weary'). Following MT and the preceding proper name 'Itiel', אֻכָל is the proper name 'Ucal' (whereas emended וָאֵכֶל from I כלה means 'I am consumed/exhausted', BDBE2227, and יָכֹל means 'I prevail').	Ucal
+wh355263	20	355263	30	13	מָה	מָה	how how	duplicate_word_glitch	HALOT4390	Accidental consecutive word duplication ('how') in word-aligned rendering.	how
+wh359768	21	359768	2	11	כֹּל	כָל	all all	duplicate_word_glitch	HALOT3833	Accidental consecutive word duplication ('all') in word-aligned rendering.	all
+wh360031	21	360031	2	22	כֹּל	כָל	all all	duplicate_word_glitch	HALOT3833	Accidental consecutive word duplication ('all') in word-aligned rendering.	all
+wh361850	21	361850	7	26	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh362557	21	362557	9	10	אַיִן	אֵ֨ין	there is no no	duplicate_word_glitch	HALOT401	Accidental consecutive word duplication ('no') in word-aligned rendering.	there is no
+wh212956	23	212956	3	3	חֶרֶשׁ	חֲרָשִׁ֖ים	craftsman	lexical_semantic_audit	BDBE3024	Confuses the homograph חֲרָשִׁים (pl. of חֶרֶשׁ, H2791b, 'magic arts, sorcery') with חָרָשׁ (H2796, 'craftsman'; neither HALOT2956 nor BDBE3027 cites Isa 3:3). In parallel with וּנְבֹון לָחַשׁ ('clever at charms'), BDBE3024, CHALOT2833, and HALOT2951 assign Isa 3:3 to חֶרֶשׁ ('skilled in magic arts'; idiomatically חֲכַם חֲרָשִׁים = 'skilled magician').	in magic arts
+wh213003	23	213003	3	6	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh213573	23	213573	5	8	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh214952	23	214952	8	13	יְהוָה	יְהוָ֥ה	The LORD is the the the	duplicate_word_glitch	HALOT3378	Garbled trailing triple article ('The LORD is the the the') for יְהוָה; restore 'The LORD'.	The LORD
+wh215211	23	215211	9	5	כֹּל	כָל	every every	duplicate_word_glitch	HALOT3833	Accidental consecutive word duplication ('every') in word-aligned rendering.	every
+wh215265	23	215265	9	7	מַמְלֶכֶת	מַמְלַכְתֹּ֔ו	His his his kingdom	duplicate_word_glitch	HALOT4776	Accidental consecutive word duplication ('His') in word-aligned rendering.	His kingdom
+wh215765	23	215765	10	14	לֹא	לֹ֤א	Not not	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('Not') in word-aligned rendering.	Not
+wh216190	23	216190	11	7	וְ	וָ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh216751	23	216751	13	18	עַיִן	עֵינָֽם	Their their eyes	duplicate_word_glitch	HALOT6295	Accidental consecutive word duplication ('Their') in word-aligned rendering.	Their eyes
+wh216909	23	216909	14	4	אֵיךְ	אֵ֚יךְ	How how	duplicate_word_glitch	HALOT374	Accidental consecutive word duplication ('How') in word-aligned rendering.	How
+wh218068	23	218068	18	5	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh218111	23	218111	18	7	מִן	מֵ	from from	duplicate_word_glitch	HALOT4788	Accidental consecutive word duplication ('from') in word-aligned rendering.	from
+wh219066	23	219066	22	6	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh219273	23	219273	22	18	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh219504	23	219504	23	8	אֲשֶׁר	אֲשֶׁ֤ר	whose whose	duplicate_word_glitch	HALOT903	Accidental consecutive word duplication ('whose') in word-aligned rendering.	whose
+wh221837	23	221837	30	3	לְ	לָכֶ֛ם	your your	duplicate_word_glitch	HALOT4055	Accidental consecutive word duplication ('your') in word-aligned rendering.	your
+wh222202	23	222202	30	22	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh222268	23	222268	30	25	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh222447	23	222447	30	33	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh222841	23	222841	32	14	וְ	וָ	and and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh223048	23	223048	33	9	וְ	וְ	and and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh223214	23	223214	33	21	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh224315	23	224315	37	3	מַשְׁבֵּר	מַשְׁבֵּ֔ר	the point of	lexical_semantic_audit	HALOT5202	Word-alignment truncation/shift: rtr 'the point of' belongs to the preceding עַד and drops the noun head for מַשְׁבֵּר ('cervical opening / mouth of the womb', idiomatically 'birth' or 'the point of birth'), while 'birth' shifted to the end of the clause ('to birth deliver them').	the point of birth
+wh226091	23	226091	41	2	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh226283	23	226283	41	15	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh226836	23	226836	42	20	שׁמר	תִשְׁמֹ֑ר	You you pay attention	duplicate_word_glitch	HALOT8672	Accidental consecutive word duplication ('You') in word-aligned rendering.	You pay attention
+wh227240	23	227240	43	20	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh227517	23	227517	44	11	וְ	וְ	and and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh227639	23	227639	44	16	צָלִי	צָלִ֖י	a meal	lexical_semantic_audit	HALOT7208	Over-generalized/wrong lexical rendering: צָלִי specifically means 'roast' or 'roasted meat' (HALOT7208, BDBE7372, CHALOT7007; cognate accusative of צלה), not 'a meal', and 'he roasts a meal' is awkward English.	a roast
+wh228243	23	228243	45	21	מִי	מִ֣י	Who Who	duplicate_word_glitch	HALOT4606	Accidental consecutive word duplication ('Who') in word-aligned rendering.	Who
+wh228765	23	228765	47	14	אַיִן	אֵין	There are no no	duplicate_word_glitch	HALOT401	Accidental consecutive word duplication ('no') in word-aligned rendering.	There are no
+wh229438	23	229438	49	18	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh229648	23	229648	50	2	מַדּוּעַ	מַדּ֨וּעַ	Why Why did	duplicate_word_glitch	HALOT4364	Accidental consecutive word duplication ('Why') in word-aligned rendering.	Why did
+wh230722	23	230722	53	10	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh231009	23	231009	54	15	אֵת	אִתָּ֖ךְ	you you	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+wh232176	23	232176	58	13	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh232250	23	232250	59	3	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh232664	23	232664	60	4	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh233460	23	233460	63	1	מִי	מִי	Who Who	duplicate_word_glitch	HALOT4606	Accidental consecutive word duplication ('Who') in word-aligned rendering.	Who
+wh235606	24	235606	2	14	הוּא	ה֑וּא	he he	duplicate_word_glitch	HALOT2035	Accidental consecutive word duplication ('he') in word-aligned rendering.	he
+wh235701	24	235701	2	20	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh235865	24	235865	2	28	היה	הָי֥וּ	you have have	duplicate_word_glitch	HALOT2066	Accidental consecutive word duplication ('have') in word-aligned rendering.	you have
+wh236192	24	236192	3	9	חנף	תֶּחֱנַ֖ף	she she defiled	duplicate_word_glitch	HALOT2770	Accidental consecutive word duplication ('she') in word-aligned rendering.	she defiled
+wh236638	24	236638	4	5	הַ		the the	duplicate_word_glitch	HALOT1985	Accidental consecutive word duplication ('the') in word-aligned rendering.	the
+wh238366	24	238366	7	9	ידע	יְדַעְתֶּֽם	you you have known	duplicate_word_glitch	HALOT3230	Accidental consecutive word duplication ('you') in word-aligned rendering.	you have known
+wh240767	24	240767	11	20	וְ	וָ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh240844	24	240844	12	1	מַדּוּעַ	מַדּ֗וּעַ	Why Why	duplicate_word_glitch	HALOT4364	Accidental consecutive word duplication ('Why') in word-aligned rendering.	Why
+wh244820	24	244820	20	12	וְ	וָ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh245513	24	245513	22	10	הַ		the the	duplicate_word_glitch	HALOT1985	Accidental consecutive word duplication ('the') in word-aligned rendering.	the
+wh247249	24	247249	25	11	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh248431	24	248431	26	22	אֵת	אִתֹּ֖ו	along with with him	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('with') in word-aligned rendering.	along with him
+wh250446	24	250446	30	13	תְּעָלָה	תְּעָלָ֖ה	remedy	lexical_semantic_audit	HALOT9185	Word-alignment swap in the construct phrase רְפֻאֹות תְּעָלָה ('remedies of healing', rendered in English head-final order 'healing remedy'): 'remedy' belongs to the preceding רְפֻאֹות (pl. cstr., HALOT8004/BDBE8204), whereas II תְּעָלָה denotes 'healing' / 'recovery' (new flesh/skin forming over a wound; cf. BDBE9410, CHALOT8963, and parallel Jer 46:11).	healing
+wh251331	24	251331	31	35	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh251896	24	251896	32	19	כֹּל	כָּל	all all	duplicate_word_glitch	HALOT3833	Accidental consecutive word duplication ('all') in word-aligned rendering.	all
+wh251913	24	251913	32	20	וְ	וּ	and and still do	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and still do
+wh253111	24	253111	33	25	וְ	וָ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh254653	24	254653	36	16	אֵלֶּה	אֵֽלֶּה	these these	duplicate_word_glitch	HALOT446	Accidental consecutive word duplication ('these') in word-aligned rendering.	these
+wh257285	24	257285	40	16	עשׂה	תַּעֲשֵׂ֖ה	Do do	duplicate_word_glitch	HALOT6629	Accidental consecutive word duplication ('Do') in word-aligned rendering.	Do
+wh261285	24	261285	49	9	בוא	בָּ֣אוּ	came came	duplicate_word_glitch	HALOT1022	Accidental consecutive word duplication ('came') in word-aligned rendering.	came
+wh263067	24	263067	51	20	לְ	לִ֔י	my my	duplicate_word_glitch	HALOT4055	Accidental consecutive word duplication ('my') in word-aligned rendering.	my
+wh264261	24	264261	52	15	אָמֹון	אָמֹ֑ון	crowd	lexical_semantic_audit	HALOT554	'crowd' translates a different Hebrew word (הָמֹון in parallel 2 Kgs 25:11), not MT אָמֹון (I אָמֹון, Akk. ummānu), which means 'craftsman / artisan / master-workman' (HALOT554, CHALOT536, BDBE531 ii. אָמֹון).	craftsmen
+wh264468	24	264468	52	23	היה	יִּֽהְיוּ֙	There were were	duplicate_word_glitch	HALOT2066	Accidental consecutive word duplication ('were') in word-aligned rendering.	There were
+wh364063	25	364063	2	5	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh364130	25	364130	2	8	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh364144	25	364144	2	9	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh364198	25	364198	2	11	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh364302	25	364302	2	16	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh364766	25	364766	3	42	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh364945	25	364945	4	1	אֵיכָה	אֵיכָה֙	How How	duplicate_word_glitch	HALOT376	Accidental consecutive word duplication ('How') in word-aligned rendering.	How
+wh365428	25	365428	5	20	לָמָה	לָ֤מָּה	Why Why	duplicate_word_glitch	HALOT4205	Accidental consecutive word duplication ('Why') in word-aligned rendering.	Why
+wh266944	26	266944	6	8	לְ	לָכֶ֛ם	of you you	duplicate_word_glitch	HALOT4055	Accidental consecutive word duplication ('you') in word-aligned rendering.	of you
+wh267491	26	267491	7	20	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh269210	26	269210	11	19	בָּשָׂר	בְּשָׂרָ֔ם	their their flesh	duplicate_word_glitch	HALOT1353	Accidental consecutive word duplication ('their') in word-aligned rendering.	their flesh
+wh271138	26	271138	16	7	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh271574	26	271574	16	32	לקח	תִּקַּ֖ח	You You take	duplicate_word_glitch	HALOT4235	Accidental consecutive word duplication ('You') in word-aligned rendering.	You take
+wh272063	26	272063	16	57	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh272219	26	272219	17	3	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh272677	26	272677	17	24	יְהוָה	יְהוָה֙	the LORD the the the	duplicate_word_glitch	HALOT3378	Garbled trailing triple article ('the LORD the the the') for יְהוָה; restore 'the LORD'.	the LORD
+wh272687	26	272687	17	24	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh272692	26	272692	17	24	יְהוָה	יְהוָ֖ה	the the LORD	duplicate_word_glitch	HALOT3250	Accidental consecutive word duplication ('the') in word-aligned rendering.	the LORD
+wh272893	26	272893	18	12	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh273036	26	273036	18	19	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh273340	26	273340	19	3	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh273368	26	273368	19	5	וְ	וַ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh273494	26	273494	19	12	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh273520	26	273520	19	14	לֹא	לֹא	No no	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('No') in word-aligned rendering.	No
+wh273599	26	273599	20	4	אֵת	אֹתָ֔ם	them them	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+wh274207	26	274207	20	31	אַתֶּם	אַתֶּם֩	you you	duplicate_word_glitch	HALOT941	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+wh274874	26	274874	21	15	אִבְחָה	אִבְחַת	the threat of	lexical_semantic_audit	HALOT21	"""the threat of"" contradicts HALOT21, BDBE22, and CHALOT24 (as well as LXX σφάγια ῥομφαίας and Targum), all of which understand אִבְחַת חָרֶב in Ezek 21:15 (MT 21:20) as ""slaughter of the sword"" (reading טִבְחַת; cf. TBESH H19, NIV/NET/CSB/BSB/LEB/NASB2020 ""a sword for slaughter""). Rendering it merely as ""threat"" relies on an outdated 19th-century etymology (cf. ASV/WEB) and weakens the lexical sense of slaughter."	the slaughter of
+wh275312	26	275312	22	7	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh275527	26	275527	22	20	אֵת	אֶתְכֶֽם	you you you	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+wh276060	26	276060	23	23	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh276062	26	276062	23	23	כֹּל	כָּל	all all	duplicate_word_glitch	HALOT3833	Accidental consecutive word duplication ('all') in word-aligned rendering.	all
+wh276450	26	276450	23	43	הִיא	הִֽיא	her her	duplicate_word_glitch	HALOT2063	Accidental consecutive word duplication ('her') in word-aligned rendering.	her
+wh276590	26	276590	24	2	זֶה	זֶּ֑ה	this this	duplicate_word_glitch	HALOT2226	Accidental consecutive word duplication ('this') in word-aligned rendering.	this
+wh277012	26	277012	24	25	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh277027	26	277027	24	26	אֶל	אֵלֶ֑יךָ	to you you	duplicate_word_glitch	HALOT437	Accidental consecutive word duplication ('you') in word-aligned rendering.	to you
+wh277963	26	277963	27	10	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh277977	26	277977	27	11	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh278037	26	278037	27	15	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh278091	26	278091	27	18	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh278155	26	278155	27	23	וְ	וָ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh278283	26	278283	27	31	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh278983	26	278983	29	7	עמד	הַעֲמַדְתָּ֥	left stiff	lexical_semantic_audit	HALOT4887	'Left stiff' contradicts the lexical evidence: neither HALOT6383 nor BDBE6525 nor CHALOT6193 recognizes 'leave stiff' for עמד hif. Both HALOT4887 and BDBE5004/BDBE6525 emend MT וְהַעֲמַדְתָּ to וְהִמְעַדְתָּ (מעד hif., cf. Ps 69:24), 'to cause to shake / make totter' (cf. ESV/NRSV/ULT 'shake', NET/CSB 'unsteady', LEB 'wobble'), matching the broken-reed imagery.	made shake
+wh281479	26	281479	33	31	עשׂה	יַֽעֲשׂ֑וּ	they do do	duplicate_word_glitch	HALOT6629	Accidental consecutive word duplication ('do') in word-aligned rendering.	they do
+wh281894	26	281894	34	17	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh282456	26	282456	36	3	אֵת	אֶתְכֶ֜ם	you you	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+wh283345	26	283345	37	8	עַל	עֲלֵיהֶ֛ם	on them them	duplicate_word_glitch	HALOT6330	Accidental consecutive word duplication ('them') in word-aligned rendering.	on them
+wh283739	26	283739	37	25	הַ	הָ	the the	duplicate_word_glitch	HALOT1985	Accidental consecutive word duplication ('the') in word-aligned rendering.	the
+wh284493	26	284493	39	9	נשׂק	הִשִּׂיקוּ	use	lexical_semantic_audit	HALOT5773	Wrong lexical meaning due to collapsing the paired verbs וּבִעֲרוּ וְהִשִּׂיקוּ into the free idiom 'use ... for fuel' (cf. NET/NIV). נשׂק hif. means 'to kindle fire, light a fire' (HALOT5773, CHALOT5593), never 'use'; this also causes ABHL5354 to list 'use' as a meaning of נשׂק.	kindle
+wh285945	26	285945	40	44	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh286909	26	286909	42	11	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh289569	26	289569	46	20	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh289695	26	289695	47	1	הַ	הַ	the the	duplicate_word_glitch	HALOT1985	Accidental consecutive word duplication ('the') in word-aligned rendering.	the
+wh290321	26	290321	48	8	כְּ	כְּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh290876	26	290876	48	33	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh371198	27	371198	2	32	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh371209	27	371209	2	33	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh371760	27	371760	3	7	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh372223	27	372223	3	27	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh372592	27	372592	4	15	אֱסוּר	אֱסוּר֙	bound	lexical_semantic_audit	HALOT651	Garbled phrasing and wrong grammatical category: Aramaic אֱסוּר is a masculine noun meaning 'band, fetter, bond' (BDBE626 'band, bond'; HALOT651 'fetter (made from metal)'), not the participle 'bound'. 'with bound iron and copper' wrongly modifies iron/copper instead of expressing a metal band/fetter of iron and bronze around the stump (וּבֶאֱסוּר דִּי־פַרְזֶל וּנְחָשׁ).	a band
+wh372803	27	372803	4	23	אֱסוּר	אֱסוּר֙	bound	lexical_semantic_audit	HALOT651	Same error as wh372592: Aramaic אֱסוּר is a noun meaning 'band, fetter, bond' (BDBE626; HALOT651), not 'bound'. 'with bound iron and copper' is garbled phrasing for 'with a band [of] iron and copper' (וּבֶאֱסוּר דִּי־פַרְזֶל וּנְחָשׁ).	a band
+wh375640	27	375640	8	22	הַ	הַ֨	The the	duplicate_word_glitch	HALOT1985	Accidental consecutive word duplication ('The') in word-aligned rendering.	The
+wh377247	27	377247	11	15	לֹא	לֹ֣א	not not	duplicate_word_glitch	HALOT4057	Accidental consecutive word duplication ('not') in word-aligned rendering.	not
+wh292025	28	292025	5	3	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh292259	28	292259	6	3	כְּ	כְּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh292459	28	292459	7	7	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh292954	28	292954	9	10	כְּ	כְּ	as as	duplicate_word_glitch	HALOT3726	Accidental consecutive word duplication ('as') in word-aligned rendering.	as
+wh293402	28	293402	11	7	קרא	יִקְרָאֻ֔הוּ	they call him him	duplicate_word_glitch	HALOT7612	Accidental consecutive word duplication ('him') in word-aligned rendering.	they call him
+wh293411	28	293411	11	8	אֵיךְ	אֵ֚יךְ	How How	duplicate_word_glitch	HALOT374	Accidental consecutive word duplication ('How') in word-aligned rendering.	How
+wh293824	28	293824	13	10	אֱהִי	אֱהִ֤י	Where where	duplicate_word_glitch	HALOT176	Accidental consecutive word duplication ('Where') in word-aligned rendering.	Where
+wh294017	28	294017	14	7	וְ	וְ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh294044	28	294044	14	9	מִי	מִ֤י	Who Who	duplicate_word_glitch	HALOT4606	Accidental consecutive word duplication ('Who') in word-aligned rendering.	Who
+wh294910	29	294910	2	28	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh297133	30	297133	6	11	בָּקִיעַ	בְּקִעִֽים	into cracks	lexical_semantic_audit	HALOT1263	Garbled/wrong contextual rendering: in Amos 6:11 parallel to רְסִיסִים ('fragments'), בְּקִעִים denotes 'rubble' (HALOT1263) or 'ruins' (CHALOT1222), not 'cracks'. 'strike the house small into cracks' is nonsensical English because a crack is a gap/fissure rather than shattered debris.	into rubble
+wh300200	33	300200	3	8	אֵת	אֶת	with with	duplicate_word_glitch	HALOT926	Accidental consecutive word duplication ('with') in word-aligned rendering.	with
+wh302317	35	302317	1	9	מְגַמַּת	מְגַמַּ֥ת	push	lexical_semantic_audit	HALOT4340	מְגַמַּת is a feminine singular construct noun, not a verb. HALOT4340 defines it as 'totality' and CHALOT4165 as 'totality, all of' (BDBE4426: uncertain, 'assembling' or 'eagerness'). Rendering it as the bare transitive verb 'push' contradicts the lexicons and garbles the verse ('come push their faces eastward').	all of
+wh302914	35	302914	3	9	עור	תֵעֹור֙	You uncovered	lexical_semantic_audit	HALOT6203	Wrong grammatical person and voice, plus garbled redundancy: the MT form תֵעֹור is Niphal imperfect 3fs (passive/intransitive, agreeing with fem. subject קַשְׁתֶּךָ, 'your bow'), not 2ms active 'You uncovered' (which translates the conjectural Piel emendation תְּעָרֶה from ערה noted in HALOT6203, HALOT6596, and CHALOT H5783). In verse_text it also collides awkwardly with the preceding 'and laid bare' (עֶרְיָה).	was made bare
+wh303022	35	303022	3	17	כִּי	כִּֽי	Though though though	duplicate_word_glitch	HALOT3812	Accidental consecutive word duplication ('Though') in word-aligned rendering.	Though
+wh303558	36	303558	2	6	כָּרָה	כְּרֹ֥ת	dwellings	lexical_semantic_audit	BDBE4057	None of the standard lexicons define כְּרֹת / כָּרָה as 'dwellings'. BDBE4057 (H3741) defines it as 'cistern (or well)' from I כָּרָה ('dig', HALOT3979), while HALOT4011 and CHALOT3845 explain it as a dittograph of נֹות or pl. cs. of II כַּר ('meadows', HALOT3975). 'Dwellings' reflects the meaning of the preceding word נְוֹת ('pastures/abodes', CHALOT H5115a) or obsolete KJV phrasing rather than כְּרֹת.	wells
+wh306008	38	306008	4	7	אַתָּה	אַתָּ֧ה	are you you	duplicate_word_glitch	HALOT932	Accidental consecutive word duplication ('you') in word-aligned rendering.	are you
+wh307312	38	307312	8	16	וְ	וּ	and and	duplicate_word_glitch	HALOT2184	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+wh309362	38	309362	14	18	הַ	הַ	the the	duplicate_word_glitch	HALOT1985	Accidental consecutive word duplication ('the') in word-aligned rendering.	the
+w1833	40	1833	5	15	αὐτός	αὐτὸν	it it	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('it') in word-aligned rendering.	it
+w2060	40	2060	5	24	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w3236	40	3236	7	6	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w3290	40	3290	7	11	σύ	ὑμεῖς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w3938	40	3938	8	17	ἐγώ	ἡμῶν	our our	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('our') in word-aligned rendering.	our
+w3976	40	3976	8	20	ἔχω	ἔχουσιν	have have	duplicate_word_glitch	BDAG3442	Accidental consecutive word duplication ('have') in word-aligned rendering.	have
+w5319	40	5319	10	26	οὐδείς	οὐδὲν	nothing nothing	duplicate_word_glitch	BDAG5547	Accidental consecutive word duplication ('nothing') in word-aligned rendering.	nothing
+w5782	40	5782	11	11	εἰμί	ἐστιν	is is	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('is') in word-aligned rendering.	is
+w6891	40	6891	12	45	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w8068	40	8068	13	57	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in word-aligned rendering.	his
+w8963	40	8963	15	23	αὐτός	αὐτὸν	to him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	to him
+w9253	40	9253	16	1	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w9257	40	9257	16	1	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w9277	40	9277	16	3	καί	καὶ	And and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('And') in word-aligned rendering.	And
+w10820	40	10820	18	28	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w11004	40	11004	19	4	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w11200	40	11200	19	16	καί	Καὶ	And and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('And') in word-aligned rendering.	And
+w11225	40	11225	19	17	εἰμί	ἐστιν	There is is	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('is') in word-aligned rendering.	There is
+w11783	40	11783	20	20	αὐτός	αὐτοῦ	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w11966	40	11966	20	31	αὐτός	αὐτοῖς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w12631	40	12631	21	32	σύ	ὑμεῖς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w12748	40	12748	21	39	αὐτός	αὐτὸν	him him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w13096	40	13096	22	14	εἰμί	εἰσιν	are are	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('are') in word-aligned rendering.	are
+w13398	40	13398	22	35	αὐτός	αὐτόν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w13962	40	13962	23	27	σύ	ὑμῖν	to you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	to you
+w14162	40	14162	23	37	αὐτός	αὐτῆς	her her	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('her') in word-aligned rendering.	her
+w15040	40	15040	25	2	εἰμί	ἦσαν	were were	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('were') in word-aligned rendering.	were
+w15232	40	15232	25	16	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w15388	40	15388	25	25	καί	καὶ	so and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	so and
+w15608	40	15608	25	37	σύ	σε	you you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w15619	40	15619	25	38	σύ	σε	you you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w15653	40	15653	25	40	οὗτος	τούτων	of of these	duplicate_word_glitch	BDAG5566	Accidental consecutive word duplication ('of') in word-aligned rendering.	of these
+w15753	40	15753	25	45	οὗτος	τούτων	of of these	duplicate_word_glitch	BDAG5566	Accidental consecutive word duplication ('of') in word-aligned rendering.	of these
+w16389	40	16389	26	39	θέλω	θέλω	will will	duplicate_word_glitch	BDAG3617	Accidental consecutive word duplication ('will') in word-aligned rendering.	will
+w16881	40	16881	26	67	αὐτός	αὐτόν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w17005	40	17005	26	75	καί	καὶ	And and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('And') in word-aligned rendering.	And
+w17031	40	17031	27	2	αὐτός	αὐτὸν	him him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w18057	40	18057	28	3	εἰμί	ἦν	was was	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('was') in word-aligned rendering.	was
+w18284	40	18284	28	17	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w18833	41	18833	1	31	αὐτός	αὐτὴν	her her	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('her') in word-aligned rendering.	her
+w21510	41	21510	5	43	αὐτός	αὐτοῖς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w21553	41	21553	6	2	τίς	τίς	What what	duplicate_word_glitch	BDAG7532	Accidental consecutive word duplication ('What') in word-aligned rendering.	What
+w21952	41	21952	6	24	αὐτός	αὐτῆς	her Her	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('her') in word-aligned rendering.	her
+w22108	41	22108	6	33	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w22324	41	22324	6	47	εἰμί	ἦν	was was	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('was') in word-aligned rendering.	was
+w23673	41	23673	8	35	ἕνεκα, εἵνεκεν	ἕνεκεν	for for	duplicate_word_glitch	BDAG2693	Accidental consecutive word duplication ('for') in word-aligned rendering.	for
+w24085	41	24085	9	20	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w24808	41	24808	10	16	αὐτός	αὐτὰ	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w25161	41	25161	10	34	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w25206	41	25206	10	37	σύ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in word-aligned rendering.	your
+w25403	41	25403	10	48	αὐτός	αὐτῷ	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w26089	41	26089	12	3	αὐτός	αὐτὸν	him him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w26158	41	26158	12	8	αὐτός	αὐτόν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w27008	41	27008	13	11	σύ	ὑμᾶς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w27463	41	27463	14	1	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w28193	41	28193	14	44	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w28660	41	28660	15	1	Ἰησοῦς	Ἰησοῦν	Jesus him him	duplicate_word_glitch	BDAG3786	Accidental consecutive word duplication ('him') in word-aligned rendering.	Jesus him
+w28994	41	28994	15	27	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in word-aligned rendering.	his
+w29166	41	29166	15	40	εἰμί	Ἦσαν	were were	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('were') in word-aligned rendering.	were
+w31187	42	31187	2	22	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w31409	42	31409	2	36	οὗτος	αὕτη	She she	duplicate_word_glitch	BDAG5566	Accidental consecutive word duplication ('She') in word-aligned rendering.	She
+w31595	42	31595	2	47	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in word-aligned rendering.	his
+w32405	42	32405	4	9	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w32980	42	32980	4	41	αὐτός	αὐτὰ	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w33366	42	33366	5	17	ἐκ	ἐκ	from from	duplicate_word_glitch	BDAG2379	Accidental consecutive word duplication ('from') in word-aligned rendering.	from
+w34184	42	34184	6	22	σύ	ὑμᾶς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w34635	42	34635	6	46	ποιέω	ποιεῖτε	do do	duplicate_word_glitch	BDAG6147	Accidental consecutive word duplication ('do') in word-aligned rendering.	do
+w35229	42	35229	7	28	εἰμί	ἐστιν	is is	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('is') in word-aligned rendering.	is
+w35736	42	35736	8	7	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w36202	42	36202	8	29	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w36526	42	36526	8	45	σύ	σε	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w36983	42	36983	9	16	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w37067	42	37067	9	21	αὐτός	αὐτοῖς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w37474	42	37474	9	42	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w37754	42	37754	9	58	ἔχω	ἔχουσιν	have have	duplicate_word_glitch	BDAG3442	Accidental consecutive word duplication ('have') in word-aligned rendering.	have
+w38420	42	38420	10	30	αὐτός	αὐτὸν	him him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w38459	42	38459	10	33	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w39606	42	39606	11	53	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w39644	42	39644	12	2	οὐδείς	οὐδὲν	Nothing nothing	duplicate_word_glitch	BDAG5547	Accidental consecutive word duplication ('Nothing') in word-aligned rendering.	Nothing
+w39647	42	39647	12	2	εἰμί	ἐστὶν	is is	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('is') in word-aligned rendering.	is
+w40116	42	40116	12	28	σύ	ὑμᾶς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w40466	42	40466	12	48	παρά	παρ᾽	From from	duplicate_word_glitch	BDAG5674	Accidental consecutive word duplication ('From') in word-aligned rendering.	From
+w40860	42	40860	13	12	αὐτός	αὐτὴν	her her	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('her') in word-aligned rendering.	her
+w41376	42	41376	14	4	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w41384	42	41384	14	5	σύ	ὑμῶν	of you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	of you
+w42329	42	42329	15	23	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w44208	42	44208	18	33	αὐτός	αὐτόν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w44276	42	44276	18	39	αὐτός	αὐτῷ	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w44813	42	44813	19	30	αὐτός	αὐτὸν	it it	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('it') in word-aligned rendering.	it
+w45252	42	45252	20	10	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w45317	42	45317	20	15	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w45526	42	45526	20	27	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w45975	42	45975	21	12	σύ	ὑμᾶς	you you you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w45985	42	45985	21	12	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w47204	42	47204	22	54	αὐτός	αὐτὸν	him him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w47339	42	47339	22	62	καί	καὶ	And and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('And') in word-aligned rendering.	And
+w47733	42	47733	23	16	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w47777	42	47777	23	21	αὐτός	αὐτόν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w47797	42	47797	23	22	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w51856	43	51856	4	47	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in word-aligned rendering.	his
+w51918	43	51918	4	51	αὐτός	αὐτῷ	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w52658	43	52658	5	39	σύ	ὑμεῖς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w52722	43	52722	5	44	σύ	ὑμεῖς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w57374	43	57374	11	2	ἀσθενέω	ἠσθένει	It was was sick	duplicate_word_glitch	BDAG1205	Accidental consecutive word duplication ('was') in word-aligned rendering.	It was sick
+w57576	43	57576	11	16	Δίδυμος	Δίδυμος	Didumos	lexical_semantic_audit	BDAG2005	Non-standard raw transliteration ('Didumos', using u/os) where standard English biblical orthography and BDAG2005 use 'Didymus' (and standard SBL Greek transliteration uses 'y', not 'u'). Inconsistent with all other standard English names in the verse (Thomas, Jesus).	Didymus
+w58106	43	58106	11	48	ἐγώ	ἡμῶν	both our our	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('our') in word-aligned rendering.	both our
+w63571	43	63571	19	41	εἰμί	Ἦν	there was was	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('was') in word-aligned rendering.	there was
+w64037	43	64037	20	24	Δίδυμος	Δίδυμος	Didumos	lexical_semantic_audit	BDAG2005	Non-standard raw transliteration ('Didumos', using u/os) where standard English biblical orthography and BDAG2005 use 'Didymus' (and standard SBL Greek transliteration uses 'y', not 'u'). Inconsistent with all other standard English names in the verse (Thomas, Jesus).	Didymus
+w64246	43	64246	21	2	Δίδυμος	Δίδυμος	Didumos	lexical_semantic_audit	BDAG2005	Non-standard raw transliteration ('Didumos', using u/os) where standard English biblical orthography and BDAG2005 use 'Didymus' (and standard SBL Greek transliteration uses 'y', not 'u'). Inconsistent with all other standard English names in the verse (Simon Peter, Thomas, Nathanael, Cana, Galilee, Zebedee).	Didymus
+w65983	44	65983	2	40	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w66356	44	66356	3	13	ὅς, ἥ	ὃν	him him	duplicate_word_glitch	BDAG5518	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w68730	44	68730	7	20	ἀστεῖος	ἀστεῖος	extraordinary	lexical_semantic_audit	BDAG1234	'extraordinary' is a loose dynamic paraphrase (echoing NIV's 'no ordinary child') that misses the core lexical meaning of ἀστεῖος ('beautiful, handsome, well-formed, fair, pleasing'), losing the explicit allusion to Exod 2:2 LXX and parallel Heb 11:23.	beautiful
+w68770	44	68770	7	22	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in word-aligned rendering.	his
+w69060	44	69060	7	38	μετά	μετὰ	with with	duplicate_word_glitch	BDAG4955	Accidental consecutive word duplication ('with') in word-aligned rendering.	with
+w69220	44	69220	7	45	ὅς, ἥ	ἣν	it it	duplicate_word_glitch	BDAG5518	Accidental consecutive word duplication ('it') in word-aligned rendering.	it
+w69347	44	69347	7	52	καί	καὶ	And and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('And') in word-aligned rendering.	And
+w69355	44	69355	7	53	διαταγή	διαταγὰς	delivered by	lexical_semantic_audit	BDAG1966	'delivered by' substitutes a different verbal concept (παραδίδωμι 'deliver/hand over') and loses the lexical meaning of the noun διαταγή ('ordinance, command, direction'), as well as dropping εἰς. 'at the direction of' preserves both the noun sense in BDAG1966 and natural English syntax.	at the direction of
+w72464	44	72464	12	8	ὁ	ὁ	The the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('The') in word-aligned rendering.	The
+w72734	44	72734	12	20	κοιτών	κοιτῶνος	personal	lexical_semantic_audit	BDAG4420; LSJ71079	κοιτών (N-GSM) means 'bedchamber/bedroom' (the idiom ὁ ἐπὶ τοῦ κοιτῶνος means 'chamberlain'), never 'personal'; 'personal' is an adjective split from the paraphrastic English phrase 'personal attendant', losing the lexical meaning and part of speech of κοιτῶνος.	of the bedchamber
+w74396	44	74396	15	8	αὐτός	αὐτοῖς	to them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	to them
+w74927	44	74927	16	1	εἰμί	ἦν	was was	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('was') in word-aligned rendering.	was
+w76437	44	76437	18	7	Τιτίος	Τιτίου	Tit us	lexical_semantic_audit	BDAG7534	Corrupted spelling ('Tit us' with a space and missing 'i') of the proper name Τίτιος ('Titius').	Titius
+w77908	44	77908	20	19	μετά	μετὰ	with with through	duplicate_word_glitch	BDAG4955	Accidental consecutive word duplication ('with') in word-aligned rendering.	with through
+w78535	44	78535	21	16	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w78578	44	78578	21	19	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w78703	44	78703	21	25	φυλάσσω	φυλάσσεσθαι	should abstain from from from from	duplicate_word_glitch	BDAG8005	Accidental consecutive word duplication ('from') in word-aligned rendering.	should abstain from
+w79996	44	79996	23	19	αὐτός	αὐτοῦ	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w81016	44	81016	25	15	αὐτός	αὐτοῦ	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w81453	44	81453	26	11	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w81459	44	81459	26	11	αὐτός	αὐτοῖς	against them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	against them
+w82240	44	82240	27	22	εἰμί	ἔσται	will will be	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('will') in word-aligned rendering.	will be
+w82986	44	82986	28	20	σύ	ὑμᾶς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w83537	45	83537	1	20	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in word-aligned rendering.	his
+w84606	45	84606	3	29	ὁ	ὁ	the the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('the') in word-aligned rendering.	the
+w84607	45	84607	3	29	θεός	Θεὸς	is God God God	duplicate_word_glitch	BDAG3634	Accidental consecutive word duplication ('God') in word-aligned rendering.	is God
+w85014	45	85014	4	24	διά	δι᾽	for for	duplicate_word_glitch	BDAG1865	Accidental consecutive word duplication ('for') in word-aligned rendering.	for
+w85543	45	85543	6	5	αὐτός	αὐτοῦ	of his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in word-aligned rendering.	of his
+w86787	45	86787	8	29	αὐτός	αὐτοῦ	of his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in word-aligned rendering.	of his
+w89224	45	89224	14	15	σύ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in word-aligned rendering.	your
+w90736	46	90736	1	26	σύ	ὑμῶν	you you of you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you of you
+w92070	46	92070	6	4	κριτήριον	κριτήρια	disputes to	lexical_semantic_audit	BDAG4523	Garbled phrasing / alignment spillover: the plural noun κριτήρια (N-APN, 'case before a court, lawsuit, legal action' in BDAG4523 ②; cf. 'disputes') wrongly includes a dangling trailing 'to' leaked from an adjacent English infinitive verb (e.g. 'to judge' / 'to settle').	lawsuits
+w92468	46	92468	7	7	ἔχω	ἔχει	has a has has	duplicate_word_glitch	BDAG3442	Accidental consecutive word duplication ('has') in word-aligned rendering.	has a has
+w96736	46	96736	15	53	δέω	δεῖ	must must	duplicate_word_glitch	BDAG1847	Accidental consecutive word duplication ('must') in word-aligned rendering.	must
+w97299	47	97299	1	7	εἰμί	ἐστε	you you	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w97375	47	97375	1	11	ἐγώ	ἡμῶν	us us	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('us') in word-aligned rendering.	us
+w98407	47	98407	4	10	ἐγώ	ἡμῶν	our our	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('our') in word-aligned rendering.	our
+w98666	47	98666	5	9	φιλοτιμέομαι	φιλοτιμούμεθα	our goal we	lexical_semantic_audit	BDAG7931	Garbled phrasing: φιλοτιμούμεθα (V-PNI-1P, 'we aspire / make it our aim') is rendered as 'our goal we', missing the verb 'make it' and inverting the subject pronoun 'we' after the noun phrase (blending 'we make it our goal' with 'our goal ... is to').	we make it our goal
+w99887	47	99887	8	24	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w101523	47	101523	13	7	ἐγώ	ἡμεῖς	we we	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('we') in word-aligned rendering.	we
+w103297	48	103297	5	1	ἐνέχω	ἐνέχεσθε	do get trapped	lexical_semantic_audit	LSJ43054	Garbled phrasing and inverted emphatic polarity: the English auxiliary 'do' was split from 'do not' (translating preceding μή) and attached to ἐνέχεσθε (V-PPM-2P, pass. 'to be held, caught, entangled in'), making 'do get trapped' read as a positive emphatic command in 'and not again under a yoke of slavery do get trapped'.	get trapped
+w104122	49	104122	1	16	σύ	ὑμῶν	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w104268	49	104268	2	1	σύ	ὑμᾶς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w104316	49	104316	2	3	ἐγώ	ἡμῶν	our our our	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('our') in word-aligned rendering.	our
+w105180	49	105180	4	16	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w105212	49	105212	4	17	σύ	ὑμᾶς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w106239	49	106239	6	21	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w106495	50	106495	1	14	καί	καὶ	And and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('And') in word-aligned rendering.	And
+w107846	50	107846	4	18	εὐωδία	εὐωδίας	offering	lexical_semantic_audit	BDAG3416	εὐωδία means 'aroma, fragrance, sweet smell' (in ὀσμὴν εὐωδίας, 'a fragrant odor'; LSJ54520 'sweet smell'), not 'offering' (which renders θυσία/προσφορά and duplicates the adjacent 'sacrifice' for w107847 θυσίαν). Paired with w107845 'a sweet-smelling', 'aroma' accurately renders εὐωδίας.	aroma
+w108058	51	108058	1	9	σύ	ὑμῶν	about you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	about you
+w108087	51	108087	1	10	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w108292	51	108292	1	22	σύ	ὑμᾶς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w108462	51	108462	2	1	ὑπέρ	ὑπὲρ	for for for	duplicate_word_glitch	BDAG7696	Accidental consecutive word duplication ('for') in word-aligned rendering.	for
+w108515	51	108515	2	4	σύ	ὑμᾶς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w108712	51	108712	2	15	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in word-aligned rendering.	them
+w109263	51	109263	4	4	αὐτός	αὐτὸ	it it	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('it') in word-aligned rendering.	it
+w109533	52	109533	1	3	σύ	ὑμῶν	your your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in word-aligned rendering.	your
+w109600	52	109600	1	6	σύ	ὑμεῖς	You you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('You') in word-aligned rendering.	You
+w109823	52	109823	2	7	σύ	ὑμῶν	to you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	to you
+w109904	52	109904	2	12	σύ	ὑμᾶς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w110074	52	110074	2	19	ἐγώ	ἡμῶν	our our	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('our') in word-aligned rendering.	our
+w110201	52	110201	3	6	ἐγώ	ἡμῖν	us us	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('us') in word-aligned rendering.	us
+w110448	52	110448	4	6	σύ	ὑμῖν	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w110711	52	110711	5	4	οὐ	οὐκ	not not	duplicate_word_glitch	BDAG5538	Accidental consecutive word duplication ('not') in word-aligned rendering.	not
+w111183	53	111183	1	11	πᾶς	πᾶσαν	every every	duplicate_word_glitch	BDAG5850	Accidental consecutive word duplication ('every') in word-aligned rendering.	every
+w112649	54	112649	4	12	σύ	σου	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	you
+w112685	54	112685	4	14	σύ	σοι	to you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in word-aligned rendering.	to you
+w113201	54	113201	6	10	ὁ	τῶν	of of	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('of') in word-aligned rendering.	of
+w113312	54	113312	6	16	ὅς, ἥ	ὃν	him him	duplicate_word_glitch	BDAG5518	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w113417	55	113417	1	2	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w113958	55	113958	2	20	εἰμί	ἔστιν	there are are are	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('are') in word-aligned rendering.	there are
+w114280	55	114280	3	16	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w114451	55	114451	4	10	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w114452	55	114452	4	10	πορεύω	ἐπορεύθη	went went	duplicate_word_glitch	BDAG6215	Accidental consecutive word duplication ('went') in word-aligned rendering.	went
+w114737	56	114737	1	7	εἰμί	εἶναι	be be	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('be') in word-aligned rendering.	be
+w114859	56	114859	1	15	αὐτός	αὐτῶν	their their	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('their') in word-aligned rendering.	their
+w115011	56	115011	2	12	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in word-aligned rendering.	and
+w115304	57	115304	1	1	ἐγώ	ἡμῶν	our our	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('our') in word-aligned rendering.	our
+w115313	57	115313	1	2	ἐγώ	ἡμῶν	our our	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('our') in word-aligned rendering.	our
+w115450	57	115450	1	12	αὐτός	αὐτόν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in word-aligned rendering.	him
+w117134	58	117134	6	10	οὐ	οὐ	not not	duplicate_word_glitch	BDAG5538	Accidental consecutive word duplication ('not') in word-aligned rendering.	not
+w118157	58	118157	9	7	λαός	λαοῦ	for the the people	duplicate_word_glitch	BDAG4628	Accidental consecutive word duplication ('the') in word-aligned rendering.	for the people
+w119340	58	119340	11	13	εἰμί	εἰσιν	They they They openly they were	duplicate_word_glitch	BDAG2206	Garbled multi-word duplication ('They they They openly they were') for εἶμί (3pl. pres. ind. εἰσιν); restore 'they were'.	they were
+w119969	58	119969	12	15	ἐπισκοπέω	ἐπισκοποῦντες	Make sure See	lexical_semantic_audit	BDAG3102	Garbled duplication of two synonymous renderings ('Make sure' + 'See'). BDAG3102 ① defines ἐπισκοπέω with μή in Heb 12:15 as 'to give attention to, take care, see to it'.	See to it that
+w122178	59	122178	5	12	σύ	ὑμῶν	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in word-aligned rendering.	your
+w122389	60	122389	1	4	ἀμάραντος	ἀμάραντον	fade	lexical_semantic_audit	BDAG376	Opposite polarity at the word level: ἀμάραντον means 'unfading' (alpha-privative negating μαραίνω), but the English negation 'cannot' was placed only on w122385 (ἄφθαρτον) in 'cannot perish, spoil, or fade', leaving ἀμάραντον aligned to bare 'fade' (which asserts the opposite of the lemma). Note that applying 'unfading' in running text requires smoothing the shared 'cannot' across the triad.	unfading
+w122600	60	122600	1	17	παροικία	παροικίας	temporary residents	lexical_semantic_audit	BDAG5831	παροικία (N-GSF) is a singular abstract noun meaning 'sojourn, stay in a strange locality without citizenship' (BDAG5831 ①b: 'the time of your stay here in a strange land'), not plural persons 'temporary residents' (which translates πάροικοι, e.g. 1 Pet 2:11); the preposition 'as' needed by the paraphrase is also absent.	temporary stay
+w128662	66	128662	2	2	σύ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in word-aligned rendering.	your
+w128800	66	128800	2	9	σύ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in word-aligned rendering.	your
+w135527	66	135527	18	6	διπλόω	διπλώσατε	give	lexical_semantic_audit	BDAG2080	Bare 'give' omits both the lexical meaning of διπλόω ('to double') and the retributive force of the idiom διπλώσατε τὰ διπλᾶ ('pay back double'), which echoes ἀπόδοτε/ἀπέδωκεν earlier in the verse. Because w135529 (τὰ διπλᾶ) already carries 'double', 'pay back' accurately fits the word slot and context.	pay back
+w135794	66	135794	18	16	χρυσόω	κεχρυσωμένη	glittering	lexical_semantic_audit	BDAG8166	χρυσόω (V-RPP-VSF, perf. pass. ptc.) means 'to make golden, gild, adorn with gold' (BDAG8166; LSJ139186 'make golden, gild'), not active 'glittering' (a free visual paraphrase that drops both the core lexical sense and passive voice). 'adorned' fits the passive participle and the following 'with gold, precious stones, and pearls' cleanly.	adorned
+w136379	66	136379	19	16	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in word-aligned rendering.	his
+w137238	66	137238	21	12	ὁ	τοῖς	the the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('the') in word-aligned rendering.	the

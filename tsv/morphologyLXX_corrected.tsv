@@ -1,0 +1,273 @@
+WordID	Book	BookCode	Chapter	Verse	Source	Lexeme	FormattedWord	RefinedTranslation	audit_category	lexicon_ref	reason	corrected_translation
+3505	1	Gen	7	7	main	εἰσέρχομαι	Εἰσῆλθεν	went went in	duplicate_word_glitch	BDAG2359	Accidental consecutive word duplication ('went') in LXX RefinedTranslation.	went in
+6830	1	Gen	13	17	main	αὐτός	αὐτῆς	its its	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('its') in LXX RefinedTranslation.	its
+10623	1	Gen	20	16	main	ἀληθεύω	ἀλήθευσον	you are vindicated	lexical_semantic_audit	BDAG328	Wrong lexical meaning and mood/voice imported from Hebrew MT (וְנֹכָחַת, 'you are vindicated'). Greek LXX ἀλήθευσον is 2sg aorist active imperative of ἀληθεύω, 'be truthful, tell the truth' (BDAG328 cites Gen 20:16; LSJ5386 cites ἀ. πάντα 'speak truth in all things').	tell the truth
+12090	1	Gen	23	11	main	σοί	σοι	you you to you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in LXX RefinedTranslation.	you to you
+12901	1	Gen	24	27	main	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+13582	1	Gen	24	55	main	αὐτός	αὐτῆς	Her her	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('Her') in LXX RefinedTranslation.	Her
+16405	1	Gen	28	7	main	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+19296	1	Gen	31	39	main	κλέμμα	κλέμματα	You demanded payment for what was stolen	lexical_semantic_audit	BDAG4372	Imports an entire verb clause ('You demanded payment') from Hebrew MT מִיָּדִי תְּבַקְשֶׁנָּה that is absent in LXX Gen 31:39 (ἐγὼ ἀπετίννυον παρ᾿ ἐμαυτοῦ κλέμματα ἡμέρας καὶ κλέμματα νυκτός). κλέμματα is simply the accusative plural noun 'stolen goods / what was stolen' (BDAG4372, LSJ70197), paralleling wid 19299 ('for what was stolen').	for what was stolen
+20649	1	Gen	33	14	main	σχολή	σχολὴν	the pace	lexical_semantic_audit	LSJ123777	Drops the core meaning of σχολή ('leisure, rest, ease'; adv. σχολῇ 'in a leisurely way', LSJ123777; BDAG7360), rendering it simply as 'the pace' by conflation with Hebrew MT לְרֶגֶל and the following Greek πόδα ('the pace', wid 20657). 'the leisurely pace' accurately reflects κατὰ σχολὴν τῆς πορεύσεως.	the leisurely pace
+21641	1	Gen	35	6	main	ἔρχομαι	Ἦλθεν	came came there	duplicate_word_glitch	BDAG3228	Accidental consecutive word duplication ('came') in LXX RefinedTranslation.	came there
+30292	1	Gen	47	11	main	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+30318	1	Gen	47	12	main	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+32362	1	Gen	50	17	main	αὐτός	αὐτῶν	their their	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('their') in LXX RefinedTranslation.	their
+34074	2	Exod	3	22	main	αὐτός	αὐτῆς	her her	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('her') in LXX RefinedTranslation.	her
+34347	2	Exod	4	10	main	οὐ	οὐχ	not not	duplicate_word_glitch	BDAG5538	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+39276	2	Exod	12	9	main	αὐτός	αὐτῶν	any it it	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('it') in LXX RefinedTranslation.	any it
+39881	2	Exod	12	32	main	ὑμῶν	ὑμῶν	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+41157	2	Exod	14	18	main	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+41543	2	Exod	15	2	main	μοι	μοι	my my	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('my') in LXX RefinedTranslation.	my
+42904	2	Exod	17	3	main	ἡμῶν	ἡμῶν	our our	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('our') in LXX RefinedTranslation.	our
+44800	2	Exod	20	24	main	ὑμῶν	ὑμῶν	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+44806	2	Exod	20	24	main	ὑμῶν	Ὑμῶν	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+45181	2	Exod	21	19	main	ἀποτίνω	ἀποτείσει	he must pay for for	duplicate_word_glitch	BDAG1046	Accidental consecutive word duplication ('for') in LXX RefinedTranslation.	he must pay for
+45376	2	Exod	21	29	main	ὁ	ὁ	the the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('the') in LXX RefinedTranslation.	the
+46046	2	Exod	22	28	main	σοῦ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+47024	2	Exod	24	10	main	ὥσπερ	ὥσπερ	as as	duplicate_word_glitch	BDAG8248	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+51139	2	Exod	30	10	main	ὁ	τοῦ	the the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('the') in LXX RefinedTranslation.	the
+52944	2	Exod	33	5	main	ὑμῶν	ὑμῶν	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+57445	3	Lev	1	3	main	αὐτός	αὐτὸ	it it	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('it') in LXX RefinedTranslation.	it
+58479	3	Lev	3	17	main	οὐ	οὐκ	no no	duplicate_word_glitch	BDAG5538	Accidental consecutive word duplication ('no') in LXX RefinedTranslation.	no
+59629	3	Lev	5	10	main	περί	περὶ	for for	duplicate_word_glitch	BDAG5931	Accidental consecutive word duplication ('for') in LXX RefinedTranslation.	for
+62838	3	Lev	10	6	main	μή	μὴ	not not	duplicate_word_glitch	BDAG5002	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+69498	3	Lev	18	9	main	οὐ	οὐκ	not not	duplicate_word_glitch	BDAG5538	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+69510	3	Lev	18	10	main	οὐ	οὐκ	not not	duplicate_word_glitch	BDAG5538	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+71402	3	Lev	21	11	main	οὐ	οὐκ	not not even	duplicate_word_glitch	BDAG5538	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not even
+73972	3	Lev	25	18	main	αὐτός	αὐτὰ	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+75043	3	Lev	26	14	main	ποιέω	ποιήσητε	do do	duplicate_word_glitch	BDAG6147	Accidental consecutive word duplication ('do') in LXX RefinedTranslation.	do
+75062	3	Lev	26	15	main	ποιέω	ποιεῖν	do do	duplicate_word_glitch	BDAG6147	Accidental consecutive word duplication ('do') in LXX RefinedTranslation.	do
+75439	3	Lev	26	33	main	ὑμᾶς	ὑμᾶς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in LXX RefinedTranslation.	you
+80230	4	Num	5	12	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+80566	4	Num	5	24	main	ὁ	τὸ	The the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('The') in LXX RefinedTranslation.	The
+89975	4	Num	19	5	main	αὐτός	αὐτῆς	Her her	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('Her') in LXX RefinedTranslation.	Her
+92478	4	Num	22	30	main	σοί	σοι	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in LXX RefinedTranslation.	you
+98859	4	Num	32	23	main	ποιέω	ποιήσητε	you do do	duplicate_word_glitch	BDAG6147	Accidental consecutive word duplication ('do') in LXX RefinedTranslation.	you do
+100939	4	Num	35	23	main	εἰμί	ἦν	was was	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('was') in LXX RefinedTranslation.	was
+101731	5	Deut	1	10	main	ὡσεί	ὡσεὶ	as as	duplicate_word_glitch	BDAG8245	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+104778	5	Deut	4	29	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+108525	5	Deut	9	27	main	αὐτός	αὐτῶν	their their	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('their') in LXX RefinedTranslation.	their
+108556	5	Deut	9	28	main	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+109085	5	Deut	10	22	main	ὡσεί	ὡσεὶ	as as	duplicate_word_glitch	BDAG8245	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+110486	5	Deut	12	20	main	ἐν	ἐν	as as	duplicate_word_glitch	BDAG2647	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+111208	5	Deut	13	16	main	αὐτός	αὐτὴν	it it	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('it') in LXX RefinedTranslation.	it
+118284	5	Deut	26	16	main	αὐτός	αὐτὰ	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+118316	5	Deut	26	17	main	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+119681	5	Deut	28	36	main	σέ	σε	you you	duplicate_word_glitch	BDAG6748	Accidental consecutive word duplication ('you') in LXX RefinedTranslation.	you
+119988	5	Deut	28	51	main	μή	μὴ	no no no	duplicate_word_glitch	BDAG5002	Accidental consecutive word duplication ('no') in LXX RefinedTranslation.	no
+120202	5	Deut	28	56	main	αὐτός	αὐτῆς	her her	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('her') in LXX RefinedTranslation.	her
+120348	5	Deut	28	62	main	ὡσεί	ὡσεὶ	as as	duplicate_word_glitch	BDAG8245	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+120427	5	Deut	28	64	main	σύ	σὺ	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in LXX RefinedTranslation.	you
+120876	5	Deut	29	15	main	ὥς	ὡς	how how	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('how') in LXX RefinedTranslation.	how
+122595	5	Deut	31	27	main	ἐπίσταμαι	ἐπίσταμαι	know how how	duplicate_word_glitch	BDAG3109	Accidental consecutive word duplication ('how') in LXX RefinedTranslation.	know how
+126385	6	JoshB	4	18	main	καθά	καθὰ	as as	duplicate_word_glitch	BDAG3903	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+127123	6	JoshB	6	13	main	εἰσπορεύομαι	εἰσεπορεύοντο	came came	duplicate_word_glitch	BDAG2369	Accidental consecutive word duplication ('came') in LXX RefinedTranslation.	came
+130845	6	JoshB	11	4	main	ὥσπερ	ὥσπερ	as as	duplicate_word_glitch	BDAG8248	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+158113	7	JudgA	3	24	alternate	ἀποχώρησις	ἀποχωρήσει	privacy	lexical_semantic_audit	LSJ17242	LSJ17242 defines ἀποχώρησις as 'retreat' or, specifically in Koine (PMich. i 38.31, iii b.c.; Plu. Lyc. 20), 'voidance/excretion; latrine' — not abstract 'privacy'. In JudgA 3:24 (πρὸς δίφρους κάθηται ἐν τῇ ἀποχωρήσει τοῦ κοιτῶνος, paralleling Hebrew 'covering his feet' and JudgB 'emptying his feet'), it refers concretely to the 'privy' or 'latrine' of the chamber.	privy
+159616	7	JudgA	6	5	alternate	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+145343	7	JudgB	7	12	main	ὡσεί	ὡσεὶ	as as	duplicate_word_glitch	BDAG8245	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+145356	7	JudgB	7	12	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+160971	7	JudgA	7	12	alternate	ὥσπερ	ὥσπερ	as as	duplicate_word_glitch	BDAG8248	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+163756	7	JudgA	10	8	alternate	σαθρόω	ἐσάθρωσαν	They battered	lexical_semantic_audit	LSJ113117	LSJ113117 defines σαθρόω as 'make unsound or feeble', explicitly citing LXX Judg 10:8 (cod. A) (from σαθρός 'unsound, decayed, feeble'). 'They battered' imports the physical-striking nuance of the Hebrew MT (וַיִּרְעֲצוּ) rather than translating the Greek verb; 'They weakened' accurately matches LSJ113117 and pairs naturally with 'and crushed' (καὶ ἔθλασαν).	They weakened
+164843	7	JudgA	11	34	alternate	αὐτός	αὐτῷ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+165700	7	JudgA	13	12	alternate	τίς	τί	what what	duplicate_word_glitch	BDAG7532	Accidental consecutive word duplication ('what') in LXX RefinedTranslation.	what
+170426	7	JudgA	20	6	alternate	αὐτός	αὐτὴν	her her	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('her') in LXX RefinedTranslation.	her
+177154	9	1Sam/K	6	2	main	αὐτός	αὐτῶν	their their their	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('their') in LXX RefinedTranslation.	their
+181263	9	1Sam/K	13	5	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+184747	9	1Sam/K	17	8	main	οὐ	Οὐκ	not not	duplicate_word_glitch	BDAG5538	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+191453	9	1Sam/K	26	16	main	ὑμεῖς	ὑμεῖς	you you	duplicate_word_glitch	BDAG7670	Accidental consecutive word duplication ('you') in LXX RefinedTranslation.	you
+198443	10	2Sam/K	7	15	main	ἀπό	ἀφ᾿	from from	duplicate_word_glitch	BDAG904	Accidental consecutive word duplication ('from') in LXX RefinedTranslation.	from
+205065	10	2Sam/K	16	6	main	λιθάζω	λιθάζων	throwing at	lexical_semantic_audit	LSJ77213	Incomplete/truncated lexical rendering and garbled phrase: λιθάζω means 'to stone / fling stones' (LSJ77213 II, BDAG4684, both citing 2 Kgdms 16:6), not bare 'throwing at'. Dropping 'stone(s)' produces the misleading word-level text 'throwing at stones David'.	stoning
+205784	10	2Sam/K	17	11	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+212580	11	1/3Kgs	1	20	main	σέ	σὲ	you you	duplicate_word_glitch	BDAG6748	Accidental consecutive word duplication ('you') in LXX RefinedTranslation.	you
+215051	11	1/3Kgs	2	46	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+226092	11	1/3Kgs	15	13	main	καταδύσις	καταδύσεις	underground places	lexical_semantic_audit	LSJ65500	LSJ65500 defines κατάδυσις in sense II as 'hiding-place, hole' (and = θαλάμη, lair/chamber; full LSJ IV also notes it stands for Heb. מִפְלֶצֶת, 'a thing to shudder at', in 3Ki 15:13). 'underground places' wrongly narrows the noun by importing 'underground' from sense I.2 (a river's descent into an underground course) and omits the core sense of hiding-place/recess, which is also incongruous with ἐξέκοψεν ('cut down') and ἐνέπρησεν πυρὶ ('burned them with fire'). 'hiding places' (pl., N.APF) faithfully renders LSJ65500 II in the Greek text.	hiding places
+228829	11	1/3Kgs	18	28	main	ἔκχυσις	ἐκχύσεως	poured	lexical_semantic_audit	BDAG2521	Wrong part of speech and garbled word-level phrasing: ἐκχύσεως is a genitive singular noun ('outpouring, pouring out, shedding'; BDAG2521 cites 3 Kgdms 18:28, LSJ40502 'pouring out, shedding αἵματος'), not the past-tense verb 'poured', which yields 'until poured blood over them' instead of 'until the outpouring of blood over them'.	the outpouring of
+232264	11	1/3Kgs	22	20	main	ἔπω	εἶπεν	said said	duplicate_word_glitch	BDAG4642	Accidental consecutive word duplication ('said') in LXX RefinedTranslation.	said
+232482	11	1/3Kgs	22	31	main	πολεμέω	πολεμεῖτε	Do fight with with	duplicate_word_glitch	BDAG6159	Accidental consecutive word duplication ('with') in LXX RefinedTranslation.	Do fight with
+236503	12	2/4Kgs	5	18	main	οὗτος	τούτῳ	this this	duplicate_word_glitch	BDAG5566	Accidental consecutive word duplication ('this') in LXX RefinedTranslation.	this
+237136	12	2/4Kgs	6	19	main	οὐ	οὐχ	not not	duplicate_word_glitch	BDAG5538	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+239535	12	2/4Kgs	9	20	main	παραλλαγή	παραλλαγῇ	erratically	lexical_semantic_audit	LSJ95866	Wrong lexical sense: full LSJ95866 (TFLSJ G3883, sense IV) specifically defines the LXX idiom ἐν παραλλαγῇ γενέσθαι as 'frenzy, madness' (rendering Heb. בְשִׁגָּעוֹן). 'erratically' derives from sense I ('shifting/variation') and means 'irregularly/inconsistently', missing the attested sense of madness/frenzy (and ἐν at 239534 is blanked, so 'in madness' also matches N.DSF grammar).	in madness
+259293	13	1Chr	13	2	main	εἰ	εἰ	If if	duplicate_word_glitch	BDAG2283	Accidental consecutive word duplication ('If') in LXX RefinedTranslation.	If
+260763	13	1Chr	16	22	main	πονηρεύομαι	πονηρεύεσθε	do do evil	duplicate_word_glitch	BDAG6203	Accidental consecutive word duplication ('do') in LXX RefinedTranslation.	do evil
+266757	13	1Chr	28	2	main	μου	Μου	my my	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('my') in LXX RefinedTranslation.	my
+268269	14	2Chr	1	11	main	αἰτέω	ᾐτήσω	you did ask for for	duplicate_word_glitch	BDAG221	Accidental consecutive word duplication ('for') in LXX RefinedTranslation.	you did ask for
+268394	14	2Chr	1	15	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+268402	14	2Chr	1	15	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+271372	14	2Chr	6	38	main	αὐτός	αὐτῶν	their their	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('their') in LXX RefinedTranslation.	their
+273214	14	2Chr	9	27	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+273219	14	2Chr	9	27	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+273242	14	2Chr	9	29	main	ὁ	οἱ	As for the the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('the') in LXX RefinedTranslation.	As for the
+277869	14	2Chr	20	6	main	οὐχί	οὐχὶ	not not	duplicate_word_glitch	BDAG5571	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+280017	14	2Chr	23	17	main	αὐτός	αὐτοῦ	its its	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('its') in LXX RefinedTranslation.	its
+282329	14	2Chr	27	7	main	ὁ	οἱ	The the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('The') in LXX RefinedTranslation.	The
+287037	14	2Chr	34	11	main	τετράπεδος	τετραπέδους	cut	lexical_semantic_audit	LSJ125654	τετράπεδος specifically means 'with four surfaces or sides, squared' (LSJ125654, citing λίθοι in D.S. 20.95; cf. Jer 52:4 'four-sided' in this same DB), not generic 'cut', which reflects MT אַבְנֵי מַחְצֵב ('hewn/cut stones') rather than the Greek lexical meaning. Note BDAG7496 is erroneously linked to τετράποδος ('four-footed').	squared
+288301	14	2Chr	35	19	main	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+299949	15	2Esdr	4	11	main	διαταγή	διαταγὴ	text	lexical_semantic_audit	LSJ32018	Wrong lexical meaning: both LSJ32018 ('command, ordinance') and BDAG1966 ('ordinance, direction') explicitly cite 2Esdr 4:11, and neither attests 'text' or 'copy'. 'text' imports the meaning of the underlying Aramaic פַּרְשֶׁגֶן ('copy/transcript') instead of translating Greek διαταγή.	ordinance
+303195	15	2Esdr	9	14	main	μή	μὴ	no no	duplicate_word_glitch	BDAG5002	Accidental consecutive word duplication ('no') in LXX RefinedTranslation.	no
+307808	16	2Esdr	8	4	main	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+308908	16	2Esdr	9	25	main	βρώσιμος	βρώσιμον	fruit	lexical_semantic_audit	BDAG1596	βρώσιμος is an adjective meaning 'eatable, edible, for food' (BDAG1596 citing 2 Esdr 19:25; LSJ25913), not the noun 'fruit' (καρπός). Rendering ξύλον βρώσιμον as 'tree' + 'fruit' produces 'every kind of tree fruit in abundance' in Greek word order, reversing the meaning from edible/food-bearing trees to fruit itself; 'for food' fits both BDAG/LSJ and Greek word order (cf. Lev 19:23 'any tree for food' in this same DB).	for food
+311258	16	2Esdr	13	16	main	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in LXX RefinedTranslation.	and
+312130	17	Esth	1	8	main	θέλημα	θέλημα	will will	duplicate_word_glitch	BDAG3615	Accidental consecutive word duplication ('will') in LXX RefinedTranslation.	will
+313476	17	Esth	3	13	main	διαγωγή	διαγωγὴν	follows a set	lexical_semantic_audit	LSJ30542	διαγωγή (N.ASF) means 'passing of life, way or course of life' (LSJ30542 II), not 'follows a set'. The current rendering comes from a loose paraphrase of διαγωγὴν νόμων, turning a noun into a verb plus 'set' (losing the core lexical sense) and creating garbled syntax immediately after κείμενον ('stands').	a way of life
+316187	17	Esth	8	12	main	ἐπιεικής	ἐπιεικεστέρας	greater	lexical_semantic_audit	LSJ47370	Word-alignment shift and lexical loss: ἐπιεικεστέρας is the comparative of ἐπιεικής ('fair, equitable, gentle, lenient'; LSJ47370 II.1.b, BDAG3025), never 'greater'. The translator paraphrased μετ᾿ ἐπιεικεστέρας ἀπαντήσεως as 'with greater fairness', putting only the comparative degree ('greater') on ἐπιεικεστέρας and shifting 'fairness' onto the adjacent noun ἀπαντήσεως (wid 316188, properly 'consideration/response/treatment').	more equitable
+316460	17	Esth	8	12	main	σύνολος	σύνολον	anywhere	lexical_semantic_audit	BDAG7271	Lexical mismatch: adverbial τὸ σύνολον means 'at all, whatsoever, altogether, without exception' (as in 3 Macc 3:29), not the spatial adverb 'anywhere'. 'Whatsoever' preserves the exact non-spatial emphatic force in 'every city or territory whatsoever'.	whatsoever
+442870	18	Job	10	16	main	ὀλέκω	ὀλέκεις	you and destroy	lexical_semantic_audit	LSJ89354	Garbled phrasing from a split-token alignment artifact: 'you and destroy' inserts a misplaced conjunction 'and' between the subject 'you' and verb 'destroy' for 2sg present indicative ὀλέκεις ('you ruin/destroy'). (Note: the supplied BDAG6093 snippet is wrongly for πλέκω; LSJ89354 is the correct entry for ὀλέκω.)	you destroy
+445816	18	Job	20	26	main	ἄκαυστος	ἄκαυστον	unlit	lexical_semantic_audit	LSJ4052	'unlit' in English means not burning/unignited/dark, contradicting both LSJ4052 (which gives 'unburnt; incombustible; unquenchable [v.l. for ἄσβεστος], πῦρ Lxx Jb.20.26') and the governing verb κατέδεται ('will consume him'). Even relative to MT לֹא־נֻפָּח ('not fanned/blown'), bare 'unlit' fails to express 'not kindled by human hands'. Note: BDAG279 in lex_snips is mis-linked to ἀκουστός ('audible').	unquenchable
+448780	18	Job	31	20	main	μή	μὴ	not not	duplicate_word_glitch	BDAG5002	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+382682	19	Ps	2	1	main	τίς	τί	Why why	duplicate_word_glitch	BDAG7532	Accidental consecutive word duplication ('Why') in LXX RefinedTranslation.	Why
+384678	19	Ps	12	4	main	μου	μου	me me	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('me') in LXX RefinedTranslation.	me
+391720	19	Ps	39	18	main	σύ	σὺ	You you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('You') in LXX RefinedTranslation.	You
+391721	19	Ps	39	18	main	εἰμί	εἶ	are are	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('are') in LXX RefinedTranslation.	are
+404843	19	Ps	93	3	main	καυχάομαι	καυχήσονται	will will boast	duplicate_word_glitch	BDAG4281	Accidental consecutive word duplication ('will') in LXX RefinedTranslation.	will boast
+405134	19	Ps	94	4	main	εἰμί	εἰσιν	are are	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('are') in LXX RefinedTranslation.	are
+406583	19	Ps	102	11	main	κατά	κατὰ	as as	duplicate_word_glitch	BDAG4044	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+413873	19	Ps	131	2	main	ὥς	ὡς	how how	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('how') in LXX RefinedTranslation.	how
+416356	19	Ps	143	14	main	κατάπτωμα	κατάπτωμα	broken	lexical_semantic_audit	LSJ66594	κατάπτωμα is a noun (N.NSN) meaning 'downfall, collapse' (LSJ66594), not the adjective 'broken'; rendering κατάπτωμα φραγμοῦ as 'broken' + 'fence' misrepresents both the part of speech and lexical meaning of κατάπτωμα. 'collapse of a' restores the LSJ noun sense and keeps the verse grammatical ('There is no collapse of a fence').	collapse of a
+417052	19	Ps	147	8	main	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+421981	20	Prov	1	22	main	ὅσος	ὅσον	As as	duplicate_word_glitch	BDAG5525	Accidental consecutive word duplication ('As') in LXX RefinedTranslation.	As
+422898	20	Prov	4	4	main	μέ	με	me me	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('me') in LXX RefinedTranslation.	me
+424135	20	Prov	7	13	main	αὐτός	αὐτόν	of him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	of him
+427883	20	Prov	18	8	main	ἀνδρόγυνος	ἀνδρογύνων	cowards	lexical_semantic_audit	LSJ10082	"Wrong lexical meaning: LSJ10082 explicitly cites LXX Pr 18:8 under sense 2 (""womanish man, effeminate person""), not ""coward"" (which is δειλός/ἄνανδρος). Both NETS and Brenton render ἀνδρογύνων as ""the effeminate"". ""cowards"" over-paraphrases from the parallel clause (φόβος / ὀκνηρούς) and obscures the Greek term's meaning."	the effeminate
+428835	20	Prov	21	18	main	περικάθαρμα	περικάθαρμα	is a castoff	lexical_semantic_audit	BDAG5964	Uses the 1 Cor 4:13 sense ('refuse, offscouring, castoff') instead of the specific Prov 21:18 sense explicitly cited in both BDAG5964 ('propitiatory offering, ransom, Pr 21:18') and LSJ99617 ('expiation, Pr.21.18'), rendering Heb. כֹּפֶר ('ransom'). In context, a lawless person serves as a ransom/expiation in place of the righteous, not a 'castoff' for them.	is a ransom
+430139	20	Prov	24	22	main	ἄβρωτος	ἄβρωτα	cannot eaten	lexical_semantic_audit	LSJ353	Ungrammatical, garbled phrasing ('cannot eaten'); ἄβρωτα (neut. pl. adj. of ἄβρωτος) means 'uneatable, not good for food' (LSJ353), fitting smoothly with adjacent εἶναι ('they be') in Prov 24:22e ('so that they be inedible even to young eagles').	inedible
+431144	20	Prov	32	20	main	βλάπτω	βλάπτει	harms harms harms	duplicate_word_glitch	BDAG1531	Accidental consecutive word duplication ('harms') in LXX RefinedTranslation.	harms
+436829	21	Qoh	10	16	main	ὅς	ἧς	whose whose	duplicate_word_glitch	BDAG5518	Accidental consecutive word duplication ('whose') in LXX RefinedTranslation.	whose
+436844	21	Qoh	10	17	main	ὅς	ἧς	whose whose	duplicate_word_glitch	BDAG5518	Accidental consecutive word duplication ('whose') in LXX RefinedTranslation.	whose
+507134	23	Isa	1	18	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+507142	23	Isa	1	18	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+509544	23	Isa	7	4	main	οὗτος	τούτων	these these	duplicate_word_glitch	BDAG5566	Accidental consecutive word duplication ('these') in LXX RefinedTranslation.	these
+512523	23	Isa	14	3	main	σοῦ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+513429	23	Isa	16	9	main	σοῦ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+516908	23	Isa	27	7	main	μή	Μὴ	not not	duplicate_word_glitch	BDAG5002	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+516913	23	Isa	27	7	main	αὐτός	αὐτὸς	He he	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('He') in LXX RefinedTranslation.	He
+518666	23	Isa	30	21	main	σέ	σε	you you	duplicate_word_glitch	BDAG6748	Accidental consecutive word duplication ('you') in LXX RefinedTranslation.	you
+521556	23	Isa	37	24	main	αὐτός	αὐτοῦ	its its	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('its') in LXX RefinedTranslation.	its
+524251	23	Isa	43	7	main	αὐτός	αὐτόν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+525869	23	Isa	46	4	main	ὑμᾶς	ὑμᾶς	you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in LXX RefinedTranslation.	you
+526238	23	Isa	47	10	main	σοῦ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+529417	23	Isa	55	9	main	ὥς	ὡς	just as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	just as
+531956	23	Isa	62	9	main	αὐτός	αὐτὰ	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+531964	23	Isa	62	9	main	αὐτός	αὐτὰ	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+534868	24	Jer	2	27	main	αὐτός	αὐτῶν	their their	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('their') in LXX RefinedTranslation.	their
+537256	24	Jer	6	12	main	αὐτός	αὐτῶν	their their	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('their') in LXX RefinedTranslation.	their
+538004	24	Jer	7	20	main	μου	μου	My my	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('My') in LXX RefinedTranslation.	My
+540064	24	Jer	11	13	main	κατά	κατ᾿	as as	duplicate_word_glitch	BDAG4044	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+540074	24	Jer	11	13	main	κατά	κατ᾿	as as	duplicate_word_glitch	BDAG4044	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+540930	24	Jer	13	11	main	μοι	μοι	my my my	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('my') in LXX RefinedTranslation.	my
+541235	24	Jer	13	25	main	σοῦ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+543306	24	Jer	17	25	main	αὐτός	αὐτῶν	their their	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('their') in LXX RefinedTranslation.	their
+548225	24	Jer	27	20	main	ζητέω	ζητήσουσιν	they will search for for	duplicate_word_glitch	BDAG3471	Accidental consecutive word duplication ('for') in LXX RefinedTranslation.	they will search for
+549277	24	Jer	28	25	main	σέ	σέ	you you	duplicate_word_glitch	BDAG6748	Accidental consecutive word duplication ('you') in LXX RefinedTranslation.	you
+555849	24	Jer	39	35	main	οὗτος	τοῦτο	this this	duplicate_word_glitch	BDAG5566	Accidental consecutive word duplication ('this') in LXX RefinedTranslation.	this
+560150	24	Jer	48	7	main	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+560530	24	Jer	49	5	main	ποιέω	ποιήσομεν	we do do	duplicate_word_glitch	BDAG6147	Accidental consecutive word duplication ('do') in LXX RefinedTranslation.	we do
+561287	24	Jer	51	4	main	ποιέω	ποιήσητε	Do do	duplicate_word_glitch	BDAG6147	Accidental consecutive word duplication ('Do') in LXX RefinedTranslation.	Do
+573597	26	Ezek	11	7	main	ὑμᾶς	ὑμᾶς	as for you you	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('you') in LXX RefinedTranslation.	as for you
+577569	26	Ezek	17	9	main	αὐτός	αὐτῆς	its its	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('its') in LXX RefinedTranslation.	its
+581536	26	Ezek	22	31	main	αὐτός	αὐτῶν	their their	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('their') in LXX RefinedTranslation.	their
+582239	26	Ezek	23	34	main	αὐτός	αὐτῆς	her her	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('her') in LXX RefinedTranslation.	her
+590120	26	Ezek	36	37	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+592847	26	Ezek	40	29	main	αὐτός	αὐτῆς	Its its	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('Its') in LXX RefinedTranslation.	Its
+592908	26	Ezek	40	33	main	αὐτός	αὐτῆς	Its its	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('Its') in LXX RefinedTranslation.	Its
+592968	26	Ezek	40	36	main	αὐτός	αὐτῆς	Its its	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('Its') in LXX RefinedTranslation.	Its
+601756	27	Dan	2	28	main	σοῦ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+602645	27	Dan	3	14	main	τίς	τί	why why	duplicate_word_glitch	BDAG7532	Accidental consecutive word duplication ('why') in LXX RefinedTranslation.	why
+604671	27	Dan	4	19	main	ἐπέρχομαι	ἐπέλθοι	may come upon upon	duplicate_word_glitch	BDAG2974	Accidental consecutive word duplication ('upon') in LXX RefinedTranslation.	may come upon
+606916	27	Dan	6	20	main	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in LXX RefinedTranslation.	and
+607171	27	Dan	7	1	main	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+607319	27	Dan	7	7	main	καί	καὶ	and and	duplicate_word_glitch	BDAG3948	Accidental consecutive word duplication ('and') in LXX RefinedTranslation.	and
+620700	27	DanTh	11	13	alternate	εἰσόδιον	εἰσόδια	in a campaign	lexical_semantic_audit	LSJ38436	'in a campaign' is an unsupported lexical paraphrase: εἰσόδιον means 'income, revenue' (LSJ38436, citing Thd. Dan 11:13) or cognate 'going/coming in, entry' (εἰσόδιος/εἴσοδος, BDAG2367), here rendering Hebrew infinitive absolute בֹּא ('he will surely come/enter'), never 'campaign' (στρατεία).	making an entry
+490401	30	Amos	2	9	main	καθώς	καθὼς	as as	duplicate_word_glitch	BDAG3946	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+490549	30	Amos	2	16	main	ὁ	ὁ	the The	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('the') in LXX RefinedTranslation.	the
+492469	30	Amos	8	8	main	οὐ	οὐ	not not not	duplicate_word_glitch	BDAG5538	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+497366	35	Hab	1	12	main	μου	μου	my my	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('my') in LXX RefinedTranslation.	my
+505271	38	Zech	14	18	main	ὁ	ἡ	the the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('the') in LXX RefinedTranslation.	the
+600114	73	BelTh	1	21	alternate	αὐτός	αὐτῶν	their their	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('their') in LXX RefinedTranslation.	their
+289474	77	1Esdr	1	4	main	ὑμῶν	ὑμῶν	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+565511	79	EpJer	1	4	main	μή	μὴ	not not	duplicate_word_glitch	BDAG5002	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+565529	79	EpJer	1	5	main	αὐτός	αὐτῶν	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+566434	79	EpJer	1	58	main	κρεῖσσον	κρεῖσσον	better better better	duplicate_word_glitch	BDAG4503	Accidental consecutive word duplication ('better') in LXX RefinedTranslation.	better
+566435	79	EpJer	1	58	main	εἰμί	εἶναι	is is is	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('is') in LXX RefinedTranslation.	is
+566604	79	EpJer	1	67	main	εἰμί	ἐστὶν	are are	duplicate_word_glitch	BDAG2331	Accidental consecutive word duplication ('are') in LXX RefinedTranslation.	are
+317810	80	Jdt	1	12	main	αὐτός	αὐτοῦ	his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+322912	80	Jdt	10	7	main	εἴδω	εἶδον	they saw saw	duplicate_word_glitch	BDAG2296	Accidental consecutive word duplication ('saw') in LXX RefinedTranslation.	they saw
+325281	80	Jdt	14	4	main	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+343270	81	1Mac	4	31	main	αὐτός	αὐτῶν	their their	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('their') in LXX RefinedTranslation.	their
+345175	81	1Mac	5	64	main	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+347495	81	1Mac	7	46	main	αὐτός	αὐτούς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+349160	81	1Mac	9	45	main	ἡμῶν	ἡμῶν	us us	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('us') in LXX RefinedTranslation.	us
+351046	81	1Mac	10	64	main	ὁράω	εἶδον	saw saw	duplicate_word_glitch	BDAG5480	Accidental consecutive word duplication ('saw') in LXX RefinedTranslation.	saw
+351625	81	1Mac	11	4	main	αὐτός	αὐτῷ	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+353919	81	1Mac	12	45	main	ὁ	τὰ	the the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('the') in LXX RefinedTranslation.	the
+354081	81	1Mac	12	53	main	οὐ	οὐκ	no no	duplicate_word_glitch	BDAG5538	Accidental consecutive word duplication ('no') in LXX RefinedTranslation.	no
+364613	82	2Mac	9	24	main	ἐάν	ἐάν	if if	duplicate_word_glitch	BDAG2198	Accidental consecutive word duplication ('if') in LXX RefinedTranslation.	if
+366321	82	2Mac	12	4	main	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+369456	82	2Mac	15	34	main	ὁ	τὸν	the the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('the') in LXX RefinedTranslation.	the
+369582	82	2Mac	15	39	main	ἀποτελέω	ἀποτελεῖ	gives a	lexical_semantic_audit	LSJ16898	Garbled word-level phrasing: 'gives a' carries a dangling indefinite article leaked from the adjacent noun phrase ἐπιτερπῆ τὴν χάριν ('a delightful charm'), leaving the finite verb ἀποτελεῖ broken; per LSJ16898 sense 2, ἀποτελέω means 'produce' (cf. NRSV/NETS 'produces a delightful flavor/pleasure').	produces
+371420	83	3Mac	3	21	main	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+372079	83	3Mac	4	16	main	αὐτός	αὐτοῖς	to them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	to them
+372529	83	3Mac	5	17	main	γεραίρω	γεραιρομένους	and enjoying to the full	lexical_semantic_audit	BDAG1666	Wrong lexical meaning: γεραίρω means 'offer material exhibition of esteem, honor, reward with a gift' (BDAG1666 citing 3 Macc 5:17; LSJ26994), not 'enjoying to the full' (which confuses it with εὐφραίνομαι/ἀπολαύω and echoes ἐπὶ πολύ). As a present passive participle (modifying the guests), 'and being honored' accurately reflects both lexicon and morphology.	and being honored
+375585	84	4Mac	2	14	main	ὁ	τὸν	the the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('the') in LXX RefinedTranslation.	the
+375736	84	4Mac	2	22	main	ὁ	τὸν	the the	duplicate_word_glitch	BDAG5300	Accidental consecutive word duplication ('the') in LXX RefinedTranslation.	the
+375932	84	4Mac	3	11	main	αὐτός	αὐτὸν	him him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+376272	84	4Mac	4	7	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+376719	84	4Mac	5	7	main	σοῦ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+377012	84	4Mac	5	25	main	συμπαθέω	συμπαθεῖ	acts in harmony	lexical_semantic_audit	BDAG7110	Free paraphrase replacing the lexical meaning of συμπαθέω: BDAG7110 and LSJ119911 (and TFLSJ G4834) define it as 'have/show sympathy with, sympathize with, feel for', not 'act in harmony' (which blends in κατὰ φύσιν and resembles συμφωνέω/ἁρμόζω); NRSV, NETS, Brenton, and Anderson all retain sympathy/compassion in 4 Macc 5:25.	sympathizes with
+377896	84	4Mac	7	13	main	τόνος	τόνων	with strength	lexical_semantic_audit	LSJ126650	Spurious instrumental preposition 'with' and distorted singular figurative gloss 'strength' break the genitive absolute λελυμένων μὲν ἤδη τῶν τοῦ σώματος τόνων ('with the tendons of his body already loosened', parallel to σαρκῶν 'flesh' and νεύρων 'sinews'). LSJ126650 sense 2 defines τόνοι in animals as 'sinews or tendons'.	tendons
+380321	84	4Mac	13	22	main	διά	διὰ	through through through through	duplicate_word_glitch	BDAG1865	Accidental consecutive word duplication ('through') in LXX RefinedTranslation.	through
+462185	87	Sir	7	1	main	ποιέω	ποίει	Do do	duplicate_word_glitch	BDAG6147	Accidental consecutive word duplication ('Do') in LXX RefinedTranslation.	Do
+462449	87	Sir	7	23	main	αὐτός	αὐτῶν	their their	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('their') in LXX RefinedTranslation.	their
+463168	87	Sir	10	2	main	οὕτως	οὕτως	so so	duplicate_word_glitch	BDAG5569	Accidental consecutive word duplication ('so') in LXX RefinedTranslation.	so
+465361	87	Sir	16	12	main	κατά	Κατὰ	As as	duplicate_word_glitch	BDAG4044	Accidental consecutive word duplication ('As') in LXX RefinedTranslation.	As
+467629	87	Sir	22	27	main	μή	μὴ	not not	duplicate_word_glitch	BDAG5002	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+467686	87	Sir	23	3	main	μή	μὴ	not not	duplicate_word_glitch	BDAG5002	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+475758	87	Sir	44	21	main	ὥς	ὡς	as as	duplicate_word_glitch	BDAG8241	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+476374	87	Sir	46	4	main	οὐχί	Οὐχὶ	not not	duplicate_word_glitch	BDAG5571	Accidental consecutive word duplication ('not') in LXX RefinedTranslation.	not
+477750	87	Sir	50	3	main	ὡσεί	ὡσεὶ	as as	duplicate_word_glitch	BDAG8245	Accidental consecutive word duplication ('as') in LXX RefinedTranslation.	as
+478212	87	Sir	51	3	main	σοῦ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+328371	88	TobBA	4	15	main	ποιέω	ποιήσῃς	Do do	duplicate_word_glitch	BDAG6147	Accidental consecutive word duplication ('Do') in LXX RefinedTranslation.	Do
+328740	88	TobBA	5	12	main	σοῦ	σου	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+337272	88	TobS	10	12	alternate	ἀπασπάζομαι	ἀπασπασάμενος	Then he said goodbye	lexical_semantic_audit	BDAG821	"Spurious capitalized ""Then "" with no Greek counterpart inserted directly after Καὶ (""and"", wid 337271), likely leaked from ""Then he said"" (wid 337240), and finite verb phrasing clashes with ἀπέλυσεν (""sent on their way"", wid 337273), producing garbled ""and Then he said goodbye sent on their way them"". Rendering the aorist middle participle (V.AMPNSM, BDAG821 ""take leave of, say farewell to"") as ""after saying goodbye, he"" fixes the stray word, participial syntax, and missing subject of wid 337273."	after saying goodbye, he
+330801	88	TobBA	11	14	main	μέ	με	me me	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('me') in LXX RefinedTranslation.	me
+453438	89	Wis	2	9	main	ἡμῶν	ἡμῶν	our our	duplicate_word_glitch	BDAG2259	Accidental consecutive word duplication ('our') in LXX RefinedTranslation.	our
+454275	89	Wis	5	5	main	πῶς	Πῶς	How how	duplicate_word_glitch	BDAG6597	Accidental consecutive word duplication ('How') in LXX RefinedTranslation.	How
+454617	89	Wis	6	3	main	ὑμῶν	ὑμῶν	your your	duplicate_word_glitch	BDAG7014	Accidental consecutive word duplication ('your') in LXX RefinedTranslation.	your
+456521	89	Wis	11	19	main	ὅς	ὧν	beasts whose whose	duplicate_word_glitch	BDAG5518	Accidental consecutive word duplication ('whose') in LXX RefinedTranslation.	beasts whose
+456526	89	Wis	11	19	main	δύναμαι	ἠδύνατο	could could	duplicate_word_glitch	BDAG2151	Accidental consecutive word duplication ('could') in LXX RefinedTranslation.	could
+456620	89	Wis	11	25	main	πῶς	Πῶς	how how	duplicate_word_glitch	BDAG6597	Accidental consecutive word duplication ('how') in LXX RefinedTranslation.	how
+457398	89	Wis	13	17	main	αὐτός	αὐτοῦ	his his his	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('his') in LXX RefinedTranslation.	his
+458146	89	Wis	15	11	main	αὐτός	αὐτῷ	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+459609	89	Wis	19	2	main	αὐτός	αὐτοὺς	them them	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('them') in LXX RefinedTranslation.	them
+420088	91	Od	8	57	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420100	91	Od	8	58	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420111	91	Od	8	59	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420127	91	Od	8	60	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420141	91	Od	8	61	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420154	91	Od	8	62	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420167	91	Od	8	63	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420181	91	Od	8	64	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420194	91	Od	8	65	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420207	91	Od	8	66	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420220	91	Od	8	67	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420233	91	Od	8	68	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420246	91	Od	8	69	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420259	91	Od	8	70	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420272	91	Od	8	71	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420285	91	Od	8	72	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420298	91	Od	8	73	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420310	91	Od	8	74	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420323	91	Od	8	75	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420339	91	Od	8	76	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420351	91	Od	8	77	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420364	91	Od	8	78	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420382	91	Od	8	79	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420397	91	Od	8	80	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420413	91	Od	8	81	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420426	91	Od	8	82	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420437	91	Od	8	83	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420449	91	Od	8	84	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420461	91	Od	8	85	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420475	91	Od	8	86	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420490	91	Od	8	87	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
+420503	91	Od	8	88	main	αὐτός	αὐτὸν	him him	duplicate_word_glitch	BDAG1313	Accidental consecutive word duplication ('him') in LXX RefinedTranslation.	him
